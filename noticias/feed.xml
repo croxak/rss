@@ -7,14 +7,27 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Sat, 28 Nov 2026 17:12:46 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 17:16:58 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+    <title><![CDATA[Muere ahogado oficial académico de la FARD en río de Bayaguana]]></title>
+    <link>https://elnuevodiario.com.do/muere-ahogado-oficial-academico-de-la-fard-en-rio-de-bayaguana/</link>
+    <description><![CDATA[Emil Enrique Rodríguez, un oficial académico de la Fuerza Aérea de República Dominicana, falleció ahogado en el río Cheo (Yabacao) en Bayaguana, Monte Plata. 
+
+Los organismos de socorro, incluyendo el Cuerpo de Bomberos de Bayaguana, la Defensa Civil, la Policía Nacional y unidades de rescate de la Fuerza Aérea Dominicana, se movilizaron para las labores de búsqueda y rescate. También se contó con el apoyo del Cuerpo de Bomberos de Santo Domingo Este y buzos especializados.
+
+Rodríguez, de 25 años y oriundo de Guerra, se encontraba en el balneario con otros miembros de la institución militar cuando ocurrió el incidente. La tragedia ha causado consternación entre sus familiares y compañeros.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795886187/noticias/articles/20261128_171626_article.jpg" type="image/jpeg"/>
+    <pubDate>Sat, 28 Nov 2026 17:16:58 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261128171658</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Suprema Corte ratifica condena de tres años contra hombre por malversación de fondos en Agricultura]]></title>
     <link>https://listindiario.com/la-republica/justicia/20261127/suprema-corte-ratifica-condena-tres-anos-hombre-malversacion-fondos-agricultura_931789.html</link>
     <description><![CDATA[La Suprema Corte de Justicia ha ratificado la condena de tres años de prisión para Julio Enrique Domínguez Solano por malversación de fondos del Ministerio de Agricultura. El condenado deberá pagar una multa de 200 salarios mínimos y se ordenó el decomiso de sus bienes.
@@ -1441,19 +1454,6 @@ Su extradición fue autorizada mediante el decreto 717-26, del 15 de octubre de 
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795366197/noticias/articles/20261122_164957_article.jpg" type="image/jpeg"/>
     <pubDate>Sun, 22 Nov 2026 16:50:46 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261122165046</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[COE emite alerta verde en siete provincias y el Distrito Nacional por lluvias]]></title>
-    <link>https://noticiassin.com/pais/clima/2026/11/22/coe-emite-alerta-verde-en-siete-provincias-y-el-distrito-nacional-por-lluvias-2174842/</link>
-    <description><![CDATA[El Centro de Operaciones de Emergencias (COE) ha colocado en alerta verde a siete provincias y el Distrito Nacional debido a un pronóstico de lluvias moderadas a fuertes, tormentas eléctricas, ráfagas de viento y posibilidad de granizadas.
-
-Las provincias bajo alerta son Santo Domingo, Hato Mayor, Santiago, La Vega, San Cristóbal, San José de Ocoa y Monseñor Nouel. El Instituto Dominicano de Meteorología (Indomet) señala que una vaguada y el viento del este-sureste aumentarán la humedad y la inestabilidad atmosférica.
-
-El COE recomienda evitar cruzar ríos y utilizar balnearios en las zonas afectadas. Para más información, se puede contactar al 809-472-0909 o visitar el sitio web oficial del COE.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795365950/noticias/articles/20261122_164550_article.jpg" type="image/jpeg"/>
-    <pubDate>Sun, 22 Nov 2026 16:46:35 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261122164635</guid>
   </item>
 </channel>
 </rss>
