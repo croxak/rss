@@ -7,14 +7,25 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Sat, 28 Nov 2026 17:09:34 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 17:12:46 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          <item>
+    <title><![CDATA[Suprema Corte ratifica condena de tres años contra hombre por malversación de fondos en Agricultura]]></title>
+    <link>https://listindiario.com/la-republica/justicia/20261127/suprema-corte-ratifica-condena-tres-anos-hombre-malversacion-fondos-agricultura_931789.html</link>
+    <description><![CDATA[La Suprema Corte de Justicia ha ratificado la condena de tres años de prisión para Julio Enrique Domínguez Solano por malversación de fondos del Ministerio de Agricultura. El condenado deberá pagar una multa de 200 salarios mínimos y se ordenó el decomiso de sus bienes.
+
+La investigación, llevada a cabo por la Pepca, reveló que el desfalco de RD$3.8 millones se realizó mediante transferencias ilícitas desde una cuenta del Viceministerio Administrativo y Financiero del Ministerio de Agricultura.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795885866/noticias/articles/20261128_171106_article.jpg" type="image/jpeg"/>
+    <pubDate>Sat, 28 Nov 2026 17:12:46 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261128171246</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Falla eléctrica habría provocado el encallamiento del buque cubano en Puerto Plata]]></title>
     <link>https://eltestigo.com/?rss_id=eltestigo-news-20261128170934</link>
     <description><![CDATA[La tripulación del buque cubano Nova Orion, encallado desde el pasado 17 de noviembre frente a la playa Costámbar, en Puerto Plata, reveló que una avería en el cuarto de máquinas habría provocado el accidente.
@@ -1443,17 +1454,6 @@ El COE recomienda evitar cruzar ríos y utilizar balnearios en las zonas afectad
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795365950/noticias/articles/20261122_164550_article.jpg" type="image/jpeg"/>
     <pubDate>Sun, 22 Nov 2026 16:46:35 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261122164635</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Defensa de regidor detenido en operativo antinarcótico interpone habeas corpus por arresto]]></title>
-    <link>https://www.diariolibre.com/actualidad/justicia/2026/11/22/detencion-de-willy-manuel-zorrilla-y-habeas-corpus/3727873</link>
-    <description><![CDATA[La defensa del regidor Willy Manuel Zorrilla Domínguez ha interpuesto un habeas corpus para cuestionar la legalidad de su detención durante la Operación Rompeolas. Alegan que no se cumplió el plazo constitucional de 48 horas para presentarlo ante un juez.
-
-Los abogados también denunciaron que Zorrilla Domínguez habría sufrido agresiones físicas durante su arresto. La acción judicial se fundamenta en la Constitución, el Código Procesal Penal y la Convención Americana sobre Derechos Humanos.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795365825/noticias/articles/20261122_164344_article.jpg" type="image/jpeg"/>
-    <pubDate>Sun, 22 Nov 2026 16:44:17 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261122164417</guid>
   </item>
 </channel>
 </rss>
