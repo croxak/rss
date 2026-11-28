@@ -7,14 +7,29 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Sat, 28 Nov 2026 17:16:58 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 18:03:34 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <item>
+    <title><![CDATA[Haití: «Bukele ha infundido en las fuerzas del orden el deseo de llevar a cabo operaciones»]]></title>
+    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261128180334</link>
+    <description><![CDATA[La intervención militar impulsada por el presidente salvadoreño, Nayib Bukele, ha revitalizado las operaciones de las fuerzas de seguridad haitianas contra las pandillas y contribuido al retroceso de las organizaciones criminales en algunos sectores de Puerto Príncipe, según un reportaje publicado este sábado por France 24.
+
+El medio francés señala que, después de permanecer durante años desplazados por la violencia, algunos residentes han comenzado a regresar a sus viviendas, muchas de ellas devastadas por las organizaciones criminales.
+
+Desde finales de octubre, El Salvador ha desplegado más de 2,000 militares en Haití, en una intervención que ha coincidido con la intensificación de las operaciones de las fuerzas de seguridad haitianas contra los grupos armados.
+
+No obstante, France 24 advierte que las pandillas continúan ejerciendo control sobre parte de la población y mantienen su capacidad de generar violencia.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795888974/noticias/articles/20261128_180254_article.jpg" type="image/jpeg"/>
+    <pubDate>Sat, 28 Nov 2026 18:03:34 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261128180334</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Muere ahogado oficial académico de la FARD en río de Bayaguana]]></title>
     <link>https://elnuevodiario.com.do/muere-ahogado-oficial-academico-de-la-fard-en-rio-de-bayaguana/</link>
     <description><![CDATA[Emil Enrique Rodríguez, un oficial académico de la Fuerza Aérea de República Dominicana, falleció ahogado en el río Cheo (Yabacao) en Bayaguana, Monte Plata. 
@@ -1437,23 +1452,6 @@ El Ministerio Público solicitó prisión preventiva contra los 22 imputados y q
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795367357/noticias/articles/20261122_170916_article.jpg" type="image/jpeg"/>
     <pubDate>Sun, 22 Nov 2026 17:09:56 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261122170956</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Extraditan a dominicano acusado de asesinato en El Bronx tras captura en Higüey]]></title>
-    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261122165046</link>
-    <description><![CDATA[Un dominicano de 48 años, acusado de asesinato y agresiones en El Bronx, fue extraditado a Estados Unidos después de ser capturado en Higüey, provincia La Altagracia.
-
-Se trata de Ramón Joaquín Romero Bastardo, identificado también como Ramón Romero, quien fue entregado a oficiales estadounidenses en el Aeropuerto Internacional de Las Américas. El procedimiento fue coordinado por la Procuraduría General de la República y la Dirección Nacional de Control de Drogas, con apoyo del Servicio de Alguaciles de Estados Unidos.
-
-El dominicano es requerido por la Corte Suprema del Estado de Nueva York, en el condado del Bronx, mediante una acusación formal presentada el 29 de octubre de 2024, correspondiente al expediente IND-74900-24.
-
-Los cargos incluyen asesinato en segundo grado, homicidio en primer grado —manslaughter—, agresión en grupo en primer grado, agresión en segundo grado y posesión ilícita de un arma en cuarto grado.
-
-Su extradición fue autorizada mediante el decreto 717-26, del 15 de octubre de 2026. El documento establece que Romero Bastardo aceptó voluntariamente su entrega a las autoridades estadounidenses durante una audiencia celebrada ante la Suprema Corte de Justicia dominicana.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795366197/noticias/articles/20261122_164957_article.jpg" type="image/jpeg"/>
-    <pubDate>Sun, 22 Nov 2026 16:50:46 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261122165046</guid>
   </item>
 </channel>
 </rss>
