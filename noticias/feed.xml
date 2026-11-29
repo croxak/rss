@@ -7,14 +7,25 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Sun, 29 Nov 2026 21:25:28 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 21:27:06 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+    <title><![CDATA[Omar Fernández: "Este pueblo simplemente no aguanta más"]]></title>
+    <link>https://elnacional.com.do/politica/omar-fernandez-pueblo-simplemente-aguanta_587502.html</link>
+    <description><![CDATA[Omar Fernández, senador del Distrito Nacional, participó en la Marcha del Pueblo organizada por la Fuerza del Pueblo. Durante la actividad, señaló la inseguridad, el alto costo de la vida, los precios de los alimentos y la factura eléctrica como los principales problemas que afectan a los dominicanos.
+
+La marcha, encabezada por el expresidente Leonel Fernández, fue un mensaje contundente al Gobierno para que adopte medidas concretas frente a las dificultades económicas.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795987572/noticias/articles/20261129_212612_article.jpg" type="image/jpeg"/>
+    <pubDate>Sun, 29 Nov 2026 21:27:06 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261129212706</guid>
+  </item>
+
+  <item>
     <title><![CDATA[El PP y Vox conformarían gobierno en España acabando con la era de Pedro Sánchez]]></title>
     <link>https://crhoy.com/mundo/el-pp-y-vox-conformarian-gobierno-en-espana-acabando-con-la-era-de-pedro-sanchez/</link>
     <description><![CDATA[El Partido Popular (PP) y Vox podrían formar un nuevo gobierno en España, terminando con la era de Pedro Sánchez. Con más del 60% de los votos escrutados, el PP de Alberto Núñez Feijóo y Vox sumarían 184 escaños, superando la mayoría absoluta.
@@ -1427,23 +1438,6 @@ Zorrilla está a la espera de una medida de coerción de 18 meses de cárcel, mi
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795448874/noticias/articles/20261123_154753_article.jpg" type="image/jpeg"/>
     <pubDate>Mon, 23 Nov 2026 15:48:30 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261123154830</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Nvidia reincorpora a Jensen Huang como director ejecutivo tras escándalo por presuntos vínculos con una espía china]]></title>
-    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261123140947</link>
-    <description><![CDATA[La empresa tecnológica estadounidense Nvidia anunció este lunes 23 de noviembre la restitución de su cofundador Jensen Huang como presidente, director ejecutivo y miembro de su junta directiva, apenas 11 días después de su renuncia en medio de un escándalo por relaciones extramatrimoniales, incluida una con una empresaria señalada como posible agente de inteligencia china.
-
-La decisión fue adoptada por unanimidad por el consejo de administración, que anteriormente había descartado su regreso. Según informó la compañía, la reincorporación se produjo después de varias reuniones con Huang y de recibir información de altos funcionarios del Gobierno estadounidense, tras lo cual la junta concluyó que su retorno no representa un riesgo para la seguridad nacional.
-
-Harvey C. Jones, presidente del consejo de administración, afirmó que Huang es la persona indicada para dirigir Nvidia y que su regreso responde a los intereses de los accionistas, empleados, socios comerciales y clientes.
-
-La renuncia de Huang, anunciada el 12 de noviembre, ocurrió después de revelaciones sobre sus relaciones personales, incluida una con Alice Huang, una empresaria investigada por sus posibles vínculos con los servicios de inteligencia de China. El caso provocó preocupación por la seguridad de información tecnológica estratégica y el cumplimiento de las restricciones estadounidenses a la exportación de semiconductores avanzados.
-
-La reincorporación no implica el cierre de las investigaciones. Nvidia confirmó que continuará examinando las circunstancias del caso y cooperando con las autoridades estadounidenses. Colette Kress, quien asumió temporalmente la dirección ejecutiva, continuará desempeñándose como directora financiera de la compañía.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795442931/noticias/articles/20261123_140850_article.jpg" type="image/jpeg"/>
-    <pubDate>Mon, 23 Nov 2026 14:09:47 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261123140947</guid>
   </item>
 </channel>
 </rss>
