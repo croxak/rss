@@ -7,14 +7,27 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Sun, 29 Nov 2026 13:16:09 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 13:23:52 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      <item>
+    <title><![CDATA[Jamaica busca a "Barbecue" y alerta sobre la expansión de las pandillas haitianas]]></title>
+    <link>https://www.diariolibre.com/mundo/haiti/2026/11/28/pandilleros-haitianos-en-jamaica-alerta-por-jimmy-cherizier/3734572</link>
+    <description><![CDATA[La Policía de Jamaica busca al jefe pandillero haitiano Jimmy Chérizier, alias "Barbecue", tras informes de su posible presencia en Old Harbour, St. Catherine. Las operaciones no han logrado localizarlo.
+
+Las autoridades investigan la presencia de pandilleros haitianos en Amity Hall, St. Thomas, lo que ha causado alarma entre la población. El viceprimer ministro Horace Chang advirtió sobre el riesgo de que pandilleros haitianos busquen refugio en Jamaica.
+
+Desde 2026, las fuerzas de seguridad han interceptado a 148 haitianos en el país, aunque no todos están relacionados con actividades criminales.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795958591/noticias/articles/20261129_132311_article.jpg" type="image/jpeg"/>
+    <pubDate>Sun, 29 Nov 2026 13:23:52 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261129132352</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Conceden arresto domiciliario al conductor acusado de atropellar mortalmente a dominicano en Italia]]></title>
     <link>https://eltestigo.com/?rss_id=eltestigo-news-20261129131609</link>
     <description><![CDATA[La justicia italiana concedió arresto domiciliario con vigilancia electrónica a Lorenzo Rosi, el conductor investigado por el atropellamiento que causó la muerte de Derik Hernandez Ortega, un hombre de origen dominicano, en la ciudad de La Spezia.
@@ -1431,25 +1444,6 @@ Las denuncias señalan modificaciones en contenidos biográficos y otros datos a
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795400039/noticias/articles/20261123_021358_article.jpg" type="image/jpeg"/>
     <pubDate>Mon, 23 Nov 2026 02:16:38 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261123021638</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Interior y Policía aclara que detenido en Operación Rompeolas fue desvinculado del COBA el 10 de noviembre]]></title>
-    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261122200755</link>
-    <description><![CDATA[El Ministerio de Interior y Policía (MIP) aclaró que Wander Alberto Núñez Mercedes, alias «Philip», detenido durante la Operación Rompeolas por su presunta vinculación con una red internacional de narcotráfico, fue desvinculado de la institución el pasado 10 de noviembre de 2026, nueve días antes de los operativos ejecutados por las autoridades.
-
-La aclaración surge luego de que se evelara que Núñez Mercedes figuraba en la nómina de octubre de 2026 del Ministerio de Interior y Policía, donde aparecía como representante provincial del Control de Bebidas Alcohólicas (COBA), con un salario bruto mensual de RD$35,000.
-
-Asimismo, el ministerio precisó que Núñez Mercedes desempeñaba sus funciones como representante provincial del COBA en El Seibo y no en La Altagracia, como se había informado inicialmente.
-
-La identificación de La Altagracia se sustentó en documentos oficiales de evaluación de desempeño correspondientes a 2025, en los que Núñez Mercedes aparecía registrado como representante provincial del COBA en esa demarcación. Sin embargo, la institución aclaró que su asignación correspondía a El Seibo.
-
-Núñez Mercedes figura entre los imputados de la Operación Rompeolas, una investigación del Ministerio Público y la Dirección Nacional de Control de Drogas (DNCD) sobre una presunta estructura dedicada al tráfico internacional de cocaína desde Colombia hacia República Dominicana y Puerto Rico.
-
-El Ministerio de Interior y Policía reiteró su compromiso con la transparencia y la difusión de información veraz, con el propósito de mantener a la ciudadanía debidamente informada.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795378039/noticias/articles/20261122_200718_article.png" type="image/png"/>
-    <pubDate>Sun, 22 Nov 2026 20:07:55 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261122200755</guid>
   </item>
 </channel>
 </rss>
