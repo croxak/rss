@@ -7,14 +7,27 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Mon, 30 Nov 2026 17:22:24 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 17:52:32 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+    <title><![CDATA[Prisión preventiva contra vigilante acusado de violar a paciente del hospital Cabral y Báez]]></title>
+    <link>https://www.diariolibre.com/actualidad/justicia/2026/11/30/acusacion-por-violacion-sexual-a-paciente-en-hospital-cabral-y-baez/3735836</link>
+    <description><![CDATA[Un juez en Santiago ha impuesto tres meses de prisión preventiva a Junior Peralta Tatis, acusado de violar a una paciente en el Hospital Regional Universitario José María Cabral y Báez, donde trabajaba como vigilante.
+
+La víctima identificó a Peralta Tatis como el presunto agresor. El hospital no ha emitido declaraciones sobre el caso ni sobre la situación laboral del acusado. Peralta Tatis niega las acusaciones.
+
+Fuente: Diario Libre - Edward Fernández]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796061120/noticias/articles/20261130_175200_article.jpg" type="image/jpeg"/>
+    <pubDate>Mon, 30 Nov 2026 17:52:32 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261130175232</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Incendio afectó fábrica de cigarros La Flor Dominicana en Tamboril]]></title>
     <link>https://eltestigo.com/?rss_id=eltestigo-news-20261130172224</link>
     <description><![CDATA[Un incendio afectó la mañana de este lunes las instalaciones de la reconocida fabricante de cigarros La Flor Dominicana, ubicada en el municipio de Tamboril, provincia Santiago, provocando daños en su departamento de empaquetado.
@@ -1429,19 +1442,6 @@ El presidente Abelardo de la Espriella condenó el atentado y aseguró que no ha
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795529327/noticias/articles/20261124_140846_article.jpg" type="image/jpeg"/>
     <pubDate>Tue, 24 Nov 2026 14:09:56 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261124140956</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Al menos seis miembros de bandas haitianas mueren en operación de la fuerza antipandillas]]></title>
-    <link>https://eldia.com.do/al-menos-seis-miembros-de-bandas-haitianas-mueren-en-operacion-de-la-fuerza-antipandillas/</link>
-    <description><![CDATA[La Fuerza de Supresión de Pandillas (GSF) realizó una operación en Puerto Príncipe y Artibonito, Haití, que dejó al menos seis presuntos miembros de bandas muertos y cinco fusiles incautados. La operación se llevó a cabo en las comunas de Cité Soleil, Tabarre y Gros-Morne.
-
-Medios locales informan que el número de muertos podría ser mayor, mencionando hasta 40 bajas. Uno de los muertos confirmados es alias Ninja, líder de una pandilla.
-
-La GSF ha intensificado sus operaciones, incautando armas y municiones, y busca mejorar la seguridad en las comunidades afectadas por la violencia de las bandas.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795528647/noticias/articles/20261124_135727_article.webp" type="image/webp"/>
-    <pubDate>Tue, 24 Nov 2026 13:58:09 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261124135809</guid>
   </item>
 </channel>
 </rss>
