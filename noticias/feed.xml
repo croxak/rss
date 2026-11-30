@@ -7,14 +7,29 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Mon, 30 Nov 2026 16:51:06 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 17:22:24 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  <item>
+    <title><![CDATA[Incendio afectó fábrica de cigarros La Flor Dominicana en Tamboril]]></title>
+    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261130172224</link>
+    <description><![CDATA[Un incendio afectó la mañana de este lunes las instalaciones de la reconocida fabricante de cigarros La Flor Dominicana, ubicada en el municipio de Tamboril, provincia Santiago, provocando daños en su departamento de empaquetado.
+
+A través de un comunicado, la empresa confirmó que ninguno de sus empleados resultó lesionado y advirtió que los trabajos de reconstrucción podrían ocasionar retrasos en la producción.
+
+El Cuerpo de Bomberos de Tamboril, en coordinación con la Policía Nacional, inició las investigaciones para determinar las causas del siniestro.
+
+Hasta el momento, no se ha informado sobre la magnitud de las pérdidas económicas ocasionadas por el incendio.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796059311/noticias/articles/20261130_172151_article.jpg" type="image/jpeg"/>
+    <pubDate>Mon, 30 Nov 2026 17:22:24 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261130172224</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Noé Martín Sterling, detenido con fines de extradición, fue procesado y absuelto en los casos Paya y Juan Dolio]]></title>
     <link>https://eltestigo.com/?rss_id=eltestigo-news-20261130165106</link>
     <description><![CDATA[Noé Martín Sterling Villalón, detenido con fines de extradición a Estados Unidos, enfrentó anteriormente dos procesos relacionados con narcotráfico en República Dominicana: el caso Paya y otro por cocaína ocupada en una villa de Juan Dolio. Ambos concluyeron con decisiones absolutorias a su favor.
@@ -1427,19 +1442,6 @@ La GSF ha intensificado sus operaciones, incautando armas y municiones, y busca 
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795528647/noticias/articles/20261124_135727_article.webp" type="image/webp"/>
     <pubDate>Tue, 24 Nov 2026 13:58:09 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261124135809</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[El petróleo de Texas cae un 3,88 %, hasta 80,17 dólares, su cierre más bajo desde agosto]]></title>
-    <link>https://listindiario.com/las-mundiales/20261124/petroleo-texas-cae-3-88-80-17-dolares-cierre-mas-agosto_931308.html</link>
-    <description><![CDATA[El petróleo intermedio de Texas (WTI) cerró este lunes con una caída del 3,88 %, situándose en 80,17 dólares el barril, el nivel más bajo desde agosto. Los contratos de futuros para enero disminuyeron en 3,24 dólares respecto al cierre anterior.
-
-En el último mes, el precio del petróleo de Texas ha bajado aproximadamente un 20 %. La percepción de riesgo de un conflicto militar entre Estados Unidos e Irán ha disminuido, mientras que la oferta de suministro ha aumentado.
-
-Las reservas comerciales de crudo en Estados Unidos superaron las expectativas. Los envíos de petróleo a través de puntos clave en Oriente Medio aumentaron un 19 % en el tercer trimestre de 2026. La producción de crudo en Oriente Medio alcanzó 23,1 millones de barriles diarios en octubre.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795528503/noticias/articles/20261124_135502_article.jpg" type="image/jpeg"/>
-    <pubDate>Tue, 24 Nov 2026 13:57:05 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261124135705</guid>
   </item>
 </channel>
 </rss>
