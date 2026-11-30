@@ -7,14 +7,27 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Mon, 30 Nov 2026 12:40:40 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 12:48:57 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  <item>
+    <title><![CDATA["España sabrá encontrar otra vez el camino del progreso": Pedro Sánchez dimite como líder del PSOE]]></title>
+    <link>https://www.dw.com/es/pedro-sánchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral/a-80096519</link>
+    <description><![CDATA[Pedro Sánchez ha dimitido como líder del PSOE y presidente de la Internacional Socialista, y no recogerá su acta de diputado tras las elecciones del 29 de noviembre de 2026. En su comparecencia, Sánchez afirmó que España encontrará el camino del progreso sin él al frente.
+
+El Partido Popular (PP) ganó las elecciones con 132 escaños, junto con VOX que obtuvo 52, logrando una mayoría absoluta de 184 escaños. Una gestora tomará las riendas del PSOE hasta la renovación de su dirección.
+
+Sánchez felicitó al líder del PP, Alberto Núñez Feijóo, por su victoria. El PSOE, que pasará a la oposición, fue el segundo partido más votado con 116 escaños.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796042859/noticias/articles/20261130_124738_article.jpg" type="image/jpeg"/>
+    <pubDate>Mon, 30 Nov 2026 12:48:57 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261130124857</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Arrestan a capitán de la Armada por muerte de mujer y su hijo en Los Ríos]]></title>
     <link>https://eldia.com.do/arrestan-a-capitan-de-la-armada-por-muerte-de-mujer-y-su-hijo-en-los-rios/</link>
     <description><![CDATA[El capitán de la Armada, Jhon Eric Castillo Alburquerque, ha sido arrestado por su presunta implicación en la muerte de Ovanny Michel Quezada González y su hijo de dos años. Las autoridades lo buscaban desde hacía varios días.
@@ -1423,17 +1436,6 @@ El juicio con jurado había sido programado para el 11 de enero de 2027. Aunque 
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795467932/noticias/articles/20261123_210532_article.jpg" type="image/jpeg"/>
     <pubDate>Mon, 23 Nov 2026 21:05:51 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261123210551</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Abinader reitera que personas con altos ingresos quedan excluidas del Bono Navideño]]></title>
-    <link>https://n.com.do/2026/11/23/abinader-reitera-que-personas-con-altos-ingresos-quedan-excluidas-del-bono-navideno/</link>
-    <description><![CDATA[El presidente Luis Abinader aseguró que el Bono Navideño no llegará a personas con altos ingresos, gracias a un proceso de depuración realizado por el Sistema Único de Beneficiarios (SIUBEN). Cerca de seis millones de ciudadanos con mayores ingresos fueron excluidos del padrón.
-
-El bono se entregará mediante depósitos a beneficiarios del programa Supérate y tarjetas físicas de un solo uso. Cada hogar recibirá RD$1,500, y los ingresos mensuales de los beneficiarios de tarjetas no deben superar RD$38,158.53.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795466865/noticias/articles/20261123_204745_article.webp" type="image/webp"/>
-    <pubDate>Mon, 23 Nov 2026 20:53:38 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261123205338</guid>
   </item>
 </channel>
 </rss>
