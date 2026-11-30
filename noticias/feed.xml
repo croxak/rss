@@ -7,14 +7,31 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Mon, 30 Nov 2026 14:07:13 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 14:17:43 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+    <title><![CDATA[Capturan en Colombia a pastor dominicano buscado por violación agravada en Panamá]]></title>
+    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261130141743</link>
+    <description><![CDATA[Las autoridades colombianas detuvieron al pastor dominicano Josué Manuel Domínguez Rodríguez, requerido por la justicia de Panamá por el delito de violación agravada, sobre quien pesaba una notificación roja de Interpol.
+
+Domínguez Rodríguez fue interceptado en el Aeropuerto Internacional José María Córdova, en Rionegro, Antioquia, tras arribar en un vuelo procedente de Santo Domingo, República Dominicana.
+
+Según las investigaciones de las autoridades panameñas, los hechos se remontan al 24 de junio de 2020, en el distrito de La Chorrera, donde el dominicano presuntamente aprovechó su condición de líder religioso y la confianza de una joven de 23 años para citarla en una iglesia, en cuyo interior habría cometido la agresión sexual.
+
+La captura fue resultado de la cooperación internacional entre las autoridades de República Dominicana, Colombia y Panamá, mediante un operativo coordinado por la Policía Nacional y Migración Colombia.
+
+El dominicano quedó a disposición de la Dirección de Asuntos Internacionales de la Fiscalía General de la Nación de Colombia, que deberá adelantar los trámites correspondientes para su eventual extradición a Panamá.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796048228/noticias/articles/20261130_141707_article.jpg" type="image/jpeg"/>
+    <pubDate>Mon, 30 Nov 2026 14:17:43 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261130141743</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Autopsia de Melissa Medina revela concentración de cocaína 12 veces superior a la mediana de un estudio de muertes por intoxicación]]></title>
     <link>https://eltestigo.com/?rss_id=eltestigo-news-20261130140713</link>
     <description><![CDATA[El informe de autopsia de Melissa Medina Beal, de 22 años, revela que la joven presentaba una concentración de cocaína de 1,599 nanogramos por mililitro de sangre y 1,010 nanogramos por mililitro de orina, niveles que los médicos forenses calificaron como letales.
@@ -1419,17 +1436,6 @@ Melissa Medina, de 22 años, murió el 17 de noviembre en un apartamento en el e
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795483043/noticias/articles/20261124_011723_article.jpg" type="image/jpeg"/>
     <pubDate>Tue, 24 Nov 2026 01:18:05 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261124011805</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Abinader promulga ley que prohibe mercancías producidas mediante trabajo forzoso tras arancel de EE. UU.]]></title>
-    <link>https://n.com.do/2026/11/23/abinader-promulga-ley-que-prohibe-mercancias-producidas-mediante-trabajo-forzoso-tras-arancel-de-ee-uu/</link>
-    <description><![CDATA[El presidente Luis Abinader ha promulgado la Ley núm. 97-26, que prohíbe la importación de mercancías producidas mediante trabajo forzoso en la República Dominicana. Esta legislación busca proteger la dignidad humana y asegurar la competencia leal en el comercio.
-
-La Dirección General de Aduanas será la autoridad encargada de aplicar la prohibición, mientras que el Ministerio de Trabajo evaluará la existencia de trabajo forzoso en las cadenas de suministro. La ley también establece medidas de control, como la declaración jurada de los importadores y la creación de un registro público de prohibiciones.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795468757/noticias/articles/20261123_211916_article.webp" type="image/webp"/>
-    <pubDate>Mon, 23 Nov 2026 21:21:17 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261123212117</guid>
   </item>
 </channel>
 </rss>
