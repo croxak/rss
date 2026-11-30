@@ -7,14 +7,27 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Mon, 30 Nov 2026 18:46:13 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 20:27:02 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+    <title><![CDATA[Operación Criptox desmantela red "Glizzy Zaza", dedicada al narcotráfico digital y lavado de activos]]></title>
+    <link>https://listindiario.com/la-republica/20261130/operacion-criptox-desmantela-red-glizzy-zaza-dedicada-narcotrafico-digital-lavado-activos_932073.html</link>
+    <description><![CDATA[La Operación Criptox desmanteló la red "Glizzy Zaza", dedicada al narcotráfico digital y lavado de activos. Utilizaban redes sociales para ofertar sustancias controladas.
+
+La operación incluyó 30 allanamientos en Santo Domingo, Baní, Santiago e Higüey, con más de 40 fiscales y 400 agentes. Se ocuparon drogas, armas y equipos para el manejo de dinero.
+
+La organización era liderada por Francisco Frías Martínez y Ángel Miguel Marte. Las autoridades continúan investigando y buscan a varios implicados.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796070386/noticias/articles/20261130_202625_article.jpg" type="image/jpeg"/>
+    <pubDate>Mon, 30 Nov 2026 20:27:02 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261130202702</guid>
+  </item>
+
+  <item>
     <title><![CDATA[El arroz que llega a la mesa de los dominicanos cumple estándares de calidad de nivel mundial]]></title>
     <link>https://eltestigo.com/?rss_id=eltestigo-news-20261130184613</link>
     <description><![CDATA[El arroz es el alimento que más se repite en la mesa dominicana, y saber que se procesa bajo controles verificados es una garantía para quien lo consume. Esa es la garantía que ofrece la certificación ISO 9001:2015 que obtuvo Pimentel & Co. (Arroz Pimco), otorgada por la casa certificadora internacional QMS para su planta en Santiago.
@@ -1433,19 +1446,6 @@ La situación se da en medio de una ola de violencia en Colombia, con recientes 
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795549367/noticias/articles/20261124_194247_article.jpg" type="image/jpeg"/>
     <pubDate>Tue, 24 Nov 2026 19:44:00 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261124194400</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Falleció Delio Gómez Ochoa, el comandante cubano que se unió a la lucha contra Trujillo]]></title>
-    <link>https://acento.com.do/actualidad/fallecio-delio-gomez-ochoa-el-comandante-cubano-que-se-unio-a-la-lucha-contra-trujillo-9791884.html</link>
-    <description><![CDATA[Falleció Delio Gómez Ochoa, el comandante cubano que se unió a la lucha contra Trujillo. Participó en la expedición del 14 de junio de 1959, organizada para derrocar el régimen de Rafael Leónidas Trujillo.
-
-Nacido en Holguín, Cuba, en 1929, Gómez Ochoa se unió al movimiento revolucionario cubano y alcanzó el grado de comandante del Ejército Rebelde. Tras el triunfo de la Revolución cubana, se involucró en la expedición internacionalista contra Trujillo.
-
-Fue capturado y torturado, pero sobrevivió y fue liberado en 1961. En República Dominicana, recibió la Orden al Mérito de Duarte, Sánchez y Mella y fue reconocido por el Senado como héroe nacional.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795542172/noticias/articles/20261124_174252_article.jpg" type="image/jpeg"/>
-    <pubDate>Tue, 24 Nov 2026 17:43:30 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261124174330</guid>
   </item>
 </channel>
 </rss>
