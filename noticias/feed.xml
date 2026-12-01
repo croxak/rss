@@ -7,14 +7,29 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Tue, 01 Dec 2026 13:56:31 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 14:00:35 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <item>
+    <title><![CDATA[Arrestan a dominicano en Italia tras ocupar unos dos kilos de presunta cocaína y dinero]]></title>
+    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261201140035</link>
+    <description><![CDATA[Un hombre de 30 años, identificado como dominicano por la prensa local, fue arrestado en la ciudad italiana de Trieste por presunta posesión de cocaína con fines de distribución.
+
+El procedimiento ocurrió en la vía San Francesco, cerca del jardín público De Tommasini. Según la información divulgada el 30 de noviembre, agentes de los Carabinieri observaron al hombre cuando se dirigía a un vehículo estacionado y lo sometieron a un control.
+
+Durante las inspecciones personales y del automóvil, los agentes habrían encontrado dos bloques de cocaína con un peso conjunto aproximado de dos kilos, otros envoltorios y 6,000 euros en efectivo. Un registro posterior de su vivienda permitió ocupar material para envasar sustancias y otros 1,000 euros.
+
+El detenido fue trasladado a la prisión de Trieste por disposición de la Fiscalía. Su nombre y la fecha exacta del arresto no fueron divulgados en las fuentes consultadas.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796133560/noticias/articles/20261201_135919_article.jpg" type="image/jpeg"/>
+    <pubDate>Tue, 01 Dec 2026 14:00:35 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261201140035</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Dominicano admite usar identidad robada para obtener más de US$110,000 en beneficios en Massachusetts]]></title>
     <link>https://eltestigo.com/?rss_id=eltestigo-news-20261201135631</link>
     <description><![CDATA[El dominicano Oscar Gonzalez Melo admitió ante un tribunal federal haber utilizado la identidad de un ciudadano estadounidense para obtener fraudulentamente más de US$110,000 en beneficios públicos.
@@ -1431,17 +1446,6 @@ La DNCD resaltó la colaboración con el Ministerio Público y agencias de segur
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795575168/noticias/articles/20261125_025247_article.jpg" type="image/jpeg"/>
     <pubDate>Wed, 25 Nov 2026 02:55:32 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261125025532</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[El primer ministro haitiano dice que su país tiene derecho a vivir sin el terror armado]]></title>
-    <link>https://eldia.com.do/el-primer-ministro-haitiano-dice-que-su-pais-tiene-derecho-a-vivir-sin-el-terror-armado/</link>
-    <description><![CDATA[El primer ministro de Haití, Alix Didier Fils-Aimé, ha declarado que los haitianos tienen derecho a vivir sin el terror de las bandas armadas. Esta declaración se produce en respuesta a Amnistía Internacional, que ha insistido en la necesidad de respetar los derechos humanos en la lucha contra el crimen organizado.
-
-Más de 2.000 soldados salvadoreños han sido enviados a Haití para enfrentar a las bandas armadas, lo que ha sido bien recibido por la población local. Sin embargo, tres soldados murieron y uno resultó herido en un incidente con explosivos en Puerto Príncipe.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795574097/noticias/articles/20261125_023456_article.jpg" type="image/jpeg"/>
-    <pubDate>Wed, 25 Nov 2026 02:35:34 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261125023534</guid>
   </item>
 </channel>
 </rss>
