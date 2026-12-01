@@ -7,14 +7,25 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Tue, 01 Dec 2026 18:10:33 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 21:00:14 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+    <title><![CDATA["La Casa del Paladar": el catálogo de marihuana con precios por libra en caso Glizzy Zaza]]></title>
+    <link>https://www.diariolibre.com/actualidad/nacional/2026/12/01/el-catalogo-de-marihuana-que-aparece-en-el-caso-glizzy-zaza/3736979</link>
+    <description><![CDATA[En el marco de la Operación Criptox, se ha revelado un catálogo de marihuana con precios por libra, vinculado al caso Glizzy Zaza. Este catálogo, llamado "La Casa del Paladar", utilizaba decoraciones navideñas y secciones de productos para promocionar sustancias.
+
+Las autoridades investigan a Ángel Miguel Marte, alias Bélico, como presunto responsable de la comercialización. La red utilizaba plataformas digitales para coordinar entregas y recibir pagos. Se realizaron 30 allanamientos en varias ciudades, ocupando sustancias y armas.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796158761/noticias/articles/20261201_205920_article.jpg" type="image/jpeg"/>
+    <pubDate>Tue, 01 Dec 2026 21:00:14 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261201210014</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Imponen RD$1 millón y presentación periódica a dueño de Manola TV]]></title>
     <link>https://noticiassin.com/pais/nacional/2026/12/01/imponen-rd1-millon-y-presentacion-periodica-a-dueno-de-manola-tv-2180317/</link>
     <description><![CDATA[La Justicia en Santo Domingo ha impuesto medidas de coerción al propietario de "Manola TV", Junior Concepción Alcántara. Se le exige una presentación periódica y una garantía económica de un millón de pesos.
@@ -1421,23 +1432,6 @@ El secuestro ocurrió durante el décimo aniversario del acuerdo de paz con las 
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795618678/noticias/articles/20261125_145742_article.jpg" type="image/jpeg"/>
     <pubDate>Wed, 25 Nov 2026 14:58:58 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261125145858</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Archivos de USAID revelan programa de US$5 millones contra la desinformación en República Dominicana, Guatemala y Perú]]></title>
-    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261125145537</link>
-    <description><![CDATA[Entre los documentos internos divulgados por el Gobierno de Estados Unidos figura una ficha del programa «CREDIBLE – Voces de la Juventud», financiado por la Agencia de los Estados Unidos para el Desarrollo Internacional (USAID), con una asignación de US$5 millones para el período fiscal 2022-2026.
-
-El programa, que abarcaba República Dominicana, Guatemala y Perú, identificaba como organización ejecutora al International Research & Exchanges Board (IREX) y a Luis Azurduy como contacto de referencia.
-
-Según el documento, la iniciativa tenía como propósito promover la alfabetización digital en determinados sectores de la población, capacitándolos para distinguir entre la desinformación, la información errónea y el periodismo independiente basado en hechos.
-
-La ficha, titulada «Disinformation Activity Data Sheet», no especifica cuánto dinero correspondía a República Dominicana ni identifica a los beneficiarios locales del programa.
-
-El documento forma parte de los archivos internos divulgados a través del portal oficial usaid.gov.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795618518/noticias/articles/20261125_145518_article.png" type="image/png"/>
-    <pubDate>Wed, 25 Nov 2026 14:55:37 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261125145537</guid>
   </item>
 </channel>
 </rss>
