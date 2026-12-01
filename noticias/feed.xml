@@ -7,14 +7,25 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Tue, 01 Dec 2026 17:38:57 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 17:46:27 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      <item>
+    <title><![CDATA[Muere la leyenda del cine británico Michael Caine]]></title>
+    <link>https://www.metro.pr/entretenimiento/2026/12/01/muere-la-leyenda-del-cine-britanico-michael-caine/</link>
+    <description><![CDATA[Michael Caine, legendario actor y productor británico, ha fallecido a los 93 años. Su familia comunicó que murió en su hogar, rodeado de sus seres queridos, aunque no se ha especificado la causa de su muerte.
+
+Caine, conocido por su extensa carrera en el cine, recibió dos premios Óscar y trabajó con el cineasta Christopher Nolan. En 2023, se retiró de la actuación después de su participación en "The Great Escaper".]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796147151/noticias/articles/20261201_174551_article.jpg" type="image/jpeg"/>
+    <pubDate>Tue, 01 Dec 2026 17:46:27 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261201174627</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Jefe de Nvidia responde ante el Congreso de EEUU por escándalo de espionaje para China]]></title>
     <link>https://listindiario.com/las-mundiales/20261201/jefe-nvidia-responde-congreso-eeuu-escandalo-espionaje-china_932183.html</link>
     <description><![CDATA[Jensen Huang, director ejecutivo de Nvidia, comparece ante el Congreso de Estados Unidos debido al escándalo de espionaje vinculado a China. Huang había dimitido por mantener relaciones extramatrimoniales, incluida una con una presunta espía china, pero fue reincorporado 11 días después.
@@ -1425,23 +1436,6 @@ La publicación también informó que la corte de apelación de Saint-Denis rech
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795613889/noticias/articles/20261125_133808_article.jpg" type="image/jpeg"/>
     <pubDate>Wed, 25 Nov 2026 13:38:57 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261125133857</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Dominicano se declara culpable de conspiración para distribuir cocaína en Massachusetts]]></title>
-    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261125133545</link>
-    <description><![CDATA[El dominicano Santo Victorino Lugo Veras, de 46 años, se declaró culpable ante un tribunal federal de Boston de participar en una conspiración para distribuir cocaína en Massachusetts, informó la Fiscalía federal del distrito.
-
-Lugo Veras, conocido como “Five Star”, “Virgilio” y “Virgilito”, admitió un cargo de conspiración para distribuir una sustancia controlada que involucró 500 gramos o más de cocaína. El juez Nathaniel M. Gorton programó su sentencia para el 10 de marzo de 2027.
-
-Según la investigación, agentes encubiertos establecieron contacto en 2023 con un participante que residía en Puerto Rico y ofrecía acceso a cargamentos de cocaína ubicados en Massachusetts. Las conversaciones desembocaron en una operación en un hotel de Andover, donde una mujer entregó cuatro kilogramos de la droga.
-
-La Fiscalía explicó que el análisis de teléfonos permitió identificar a Lugo Veras como proveedor. De acuerdo con los documentos judiciales citados en el comunicado, el 21 de septiembre de 2023 utilizó una aplicación cifrada para instruir el traslado de la cocaína hasta el hotel.
-
-Otros tres participantes ya se habían declarado culpables y habían recibido penas de prisión. Lugo Veras todavía no ha sido sentenciado; la pena que deberá cumplir será determinada por el tribunal.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795613712/noticias/articles/20261125_133511_article.jpg" type="image/jpeg"/>
-    <pubDate>Wed, 25 Nov 2026 13:35:45 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261125133545</guid>
   </item>
 </channel>
 </rss>
