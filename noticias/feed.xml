@@ -7,14 +7,25 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Tue, 01 Dec 2026 14:29:50 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 15:54:56 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  <item>
+    <title><![CDATA[El gobierno canadiense afirma que fue blanco de un ciberataque con ayuda de la IA]]></title>
+    <link>https://www.dw.com/es/el-gobierno-canadiense-afirma-que-sufrió-un-ciberataque-con-ayuda-de-la-ia/a-80102724</link>
+    <description><![CDATA[El gobierno de Canadá ha sido blanco de un ciberataque que se sospecha fue realizado con la ayuda de inteligencia artificial. La actividad no autorizada en sus redes ha llevado a la interrupción temporal de algunos servicios y páginas web.
+
+La ministra de Asuntos Exteriores, Anita Anand, informó sobre una brecha de ciberseguridad en el portal de control de licencias de exportación de armas. Los servicios fueron interrumpidos, pero ya han sido completamente restablecidos.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796139454/noticias/articles/20261201_153734_article.webp" type="image/webp"/>
+    <pubDate>Tue, 01 Dec 2026 15:54:56 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261201155456</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Francisco Javier García confirma que Estados Unidos le canceló el visado]]></title>
     <link>https://eltestigo.com/?rss_id=eltestigo-news-20261201142950</link>
     <description><![CDATA[El dirigente del Partido de la Liberación Dominicana (PLD) y exministro de Turismo, Francisco Javier García, confirmó este martes que las autoridades de Estados Unidos le cancelaron el visado, aunque aseguró desconocer las razones que motivaron la decisión.
@@ -1431,21 +1442,6 @@ El tribunal también ordenó que Mesa Arismendy pague una indemnización de cinc
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795576970/noticias/articles/20261125_032249_article.jpg" type="image/jpeg"/>
     <pubDate>Wed, 25 Nov 2026 03:23:33 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261125032333</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Estados Unidos reactiva portal de USAID y publica archivos, memorandos y comunicaciones internas de la agencia]]></title>
-    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261125030929</link>
-    <description><![CDATA[El Gobierno de Estados Unidos reactivó este martes 24 de noviembre el portal oficial de la Agencia de los Estados Unidos para el Desarrollo Internacional (USAID), bajo el título «USAID Files», poniendo a disposición del público documentos internos sobre las operaciones de la institución durante administraciones anteriores.
-
-La administración de Donald Trump sostiene que la agencia fue instrumentalizada para promover una agenda radical contraria a los valores estadounidenses y afirma que la publicación busca garantizar la transparencia y la rendición de cuentas.
-
-Entre los archivos divulgados figuran correos electrónicos, memorandos, conversaciones entre funcionarios, informes, videos y documentos relacionados con las interacciones de USAID con empresas tecnológicas como Meta, Google y YouTube, así como iniciativas sobre desinformación y moderación de contenidos en plataformas digitales.
-
-El material está disponible para consulta y descarga pública, incluyendo un archivo comprimido de 1.1 GB, a través de usaid.gov]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795576149/noticias/articles/20261125_030909_article.jpg" type="image/jpeg"/>
-    <pubDate>Wed, 25 Nov 2026 03:09:29 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261125030929</guid>
   </item>
 </channel>
 </rss>
