@@ -7,14 +7,29 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Wed, 02 Dec 2026 15:24:17 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 16:10:28 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+    <title><![CDATA[EE. UU. revocó visa de Francisco Javier García al amparo de la sección 221 de su Ley de Inmigración y Nacionalidad, según Listín Diario]]></title>
+    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261202161028</link>
+    <description><![CDATA[Estados Unidos revocó el visado del aspirante presidencial del Partido de la Liberación Dominicana (PLD), Francisco Javier García, amparándose en la sección 221 de su Ley de Inmigración y Nacionalidad, según informó este miércoles el periódico Listín Diario.
+
+El apartado (i) de dicha disposición otorga al secretario de Estado y a los funcionarios consulares estadounidenses la facultad discrecional de revocar, en cualquier momento, un visado previamente concedido. Asimismo, la legislación excluye la revisión judicial de estas decisiones, salvo en circunstancias excepcionales.
+
+García confirmó el martes la revocación de su visado, tras verse imposibilitado de viajar a Estados Unidos el pasado lunes 30 de noviembre.
+
+Si bien la disposición identifica el fundamento jurídico de la medida, hasta el momento no se han divulgado los motivos específicos que dieron lugar a la revocación.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796227767/noticias/articles/20261202_160926_article.jpg" type="image/jpeg"/>
+    <pubDate>Wed, 02 Dec 2026 16:10:28 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261202161028</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Panamá expulsa a dominicano con antecedentes por tráfico de fentanilo en Estados Unidos]]></title>
     <link>https://eltestigo.com/?rss_id=eltestigo-news-20261202152417</link>
     <description><![CDATA[El Servicio Nacional de Migración de Panamá ejecutó este martes 1 de diciembre la expulsión de un ciudadano dominicano que registra antecedentes penales en Estados Unidos por tráfico y venta de fentanilo.
@@ -1401,19 +1416,6 @@ González fue candidato presidencial en 2024 y proclamado vencedor por la oposic
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795707639/noticias/articles/20261126_154038_article.jpg" type="image/jpeg"/>
     <pubDate>Thu, 26 Nov 2026 15:41:32 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261126154132</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Luis Abinader le aclara a Camila García que nunca ha tenido contacto con "El Chey" y le garantiza que habrá justicia]]></title>
-    <link>https://elnuevodiario.com.do/luis-abinader-le-aclara-a-camila-garcia-que-nunca-ha-tenido-contacto-con-el-chey-y-le-garantiza-que-habra-justicia/</link>
-    <description><![CDATA[El presidente Luis Abinader llamó a la periodista Camila García para aclarar que nunca ha tenido comunicación con Eliezer Salvador, "El Chey". Abinader aseguró que habrá justicia en el caso del "atentado" contra el hermano de García en 2025.
-
-García compartió que su familia se querelló en 2025 y que algunos funcionarios prometieron la extradición de Salvador. A pesar de dejar el caso, García afirmó que el dinero o el miedo no influyeron en esa decisión. La situación se hizo pública tras recientes declaraciones de Salvador.
-
-Fuente: El Nuevo Diario]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795705778/noticias/articles/20261126_150937_article.png" type="image/png"/>
-    <pubDate>Thu, 26 Nov 2026 15:10:54 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261126151054</guid>
   </item>
 </channel>
 </rss>
