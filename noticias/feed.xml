@@ -7,14 +7,27 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Wed, 02 Dec 2026 02:24:36 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 02:39:42 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <item>
+    <title><![CDATA[Al menos 13 vuelos afectados por falla en sistema de radares del espacio aéreo dominicano]]></title>
+    <link>https://noticiassin.com/pais/nacional/2026/12/02/falla-en-radares-dominicanos-afecta-13-vuelos-y-causa-desvios-2180769/</link>
+    <description><![CDATA[Una falla técnica en el sistema de radares del espacio aéreo dominicano afectó al menos 13 vuelos. La avería en el software TopSky, utilizado por el Instituto Dominicano de Aviación Civil, provocó el desvío de dos aeronaves y retrasos en otras 11 operaciones.
+
+El vuelo B6 105 de JetBlue fue desviado a San Juan, Puerto Rico, y el vuelo DM 1735 de Arajet a Cartagena. Siete vuelos comerciales y cuatro de carga experimentaron demoras.
+
+El servicio fue restablecido y se investigan las causas de la falla.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796178921/noticias/articles/20261202_023521_article.png" type="image/png"/>
+    <pubDate>Wed, 02 Dec 2026 02:39:42 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261202023942</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Equipo de David Collado lanza cuatro frentes de campaña en todo el país este fin de semana]]></title>
     <link>https://eltestigo.com/?rss_id=eltestigo-news-20261202022436</link>
     <description><![CDATA[El equipo político de David Collado desarrollará este fin de semana una serie de actividades simultáneas en Higüey, Santiago, San Cristóbal y el Distrito Nacional, como parte de sus trabajos de organización y movilización territorial.
@@ -1411,17 +1424,6 @@ Las autoridades panameñas no revelaron la identidad ni la edad de la detenida, 
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795661313/noticias/articles/20261126_024833_article.jpg" type="image/jpeg"/>
     <pubDate>Thu, 26 Nov 2026 02:49:18 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261126024918</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Al menos diez muertos y siete heridos en un nuevo ataque de las bandas armadas en Haití]]></title>
-    <link>https://noticiassin.com/mundo/2026/11/26/ataque-de-bandas-en-haiti-deja-diez-muertos-en-kenscoff-2177133/</link>
-    <description><![CDATA[Un ataque de bandas armadas en Kenscoff, Haití, dejó al menos diez muertos y siete heridos. El incidente ocurrió en la zona de Clemenceau, donde hombres armados atacaron a campesinos en un mercado informal.
-
-La Policía Nacional de Haití, junto con la Fuerza de Tarea de Vectus Global, está llevando a cabo operaciones para localizar a los responsables. Este ataque se produce tras la instalación de bases operativas avanzadas para combatir las bandas, financiadas por la Unión Europea y ejecutadas por la OEA.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795660595/noticias/articles/20261126_023634_article.jpg" type="image/jpeg"/>
-    <pubDate>Thu, 26 Nov 2026 02:41:06 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261126024106</guid>
   </item>
 </channel>
 </rss>
