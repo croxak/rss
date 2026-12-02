@@ -7,14 +7,27 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Wed, 02 Dec 2026 02:39:42 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 11:59:06 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+    <title><![CDATA[Concluyen los alegatos en el juicio de Emmanuel Clase y Luis Ortiz; el jurado se prepara para deliberar]]></title>
+    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261202115906</link>
+    <description><![CDATA[La fiscalía y las defensas concluyeron el martes 1 de diciembre sus alegatos finales en el juicio federal contra los lanzadores dominicanos Emmanuel Clase y Luis Ortiz, acusados de participar en un presunto esquema de manipulación de apuestas. Está previsto que el jurado de Brooklyn comience a deliberar este miércoles 2 de diciembre. Al momento de esta publicación, no se había confirmado el inicio de las deliberaciones ni se conocía un veredicto.
+
+En el cierre, Michael Ferrara, abogado de Clase, sostuvo que los lanzamientos bajos que la fiscalía presentó como sospechosos buscaban que los bateadores hicieran swing y fallaran. En su réplica, el fiscal Eric Silverberg argumentó que los mensajes, los registros financieros y los datos de apuestas respaldaban la acusación.
+
+La fiscalía alega que los dos lanzadores de los Guardianes de Cleveland dieron información anticipada a apostadores sobre lanzamientos específicos a cambio de recibir parte de las ganancias. Ambos se declararon no culpables de los cargos, que incluyen conspiración para cometer fraude electrónico, soborno deportivo y lavado de activos.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796212688/noticias/articles/20261202_115807_article.jpg" type="image/jpeg"/>
+    <pubDate>Wed, 02 Dec 2026 11:59:06 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261202115906</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Al menos 13 vuelos afectados por falla en sistema de radares del espacio aéreo dominicano]]></title>
     <link>https://noticiassin.com/pais/nacional/2026/12/02/falla-en-radares-dominicanos-afecta-13-vuelos-y-causa-desvios-2180769/</link>
     <description><![CDATA[Una falla técnica en el sistema de radares del espacio aéreo dominicano afectó al menos 13 vuelos. La avería en el software TopSky, utilizado por el Instituto Dominicano de Aviación Civil, provocó el desvío de dos aeronaves y retrasos en otras 11 operaciones.
@@ -1411,19 +1424,6 @@ Las organizaciones no identificaron por nombre a los candidatos cuestionados.]]>
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795665461/noticias/articles/20261126_035740_article.jpg" type="image/jpeg"/>
     <pubDate>Thu, 26 Nov 2026 03:57:59 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261126035759</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Detienen en Panamá a dominicana requerida por delito de secuestro]]></title>
-    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261126024918</link>
-    <description><![CDATA[Una mujer de nacionalidad dominicana fue detenida por la Policía Nacional de Panamá durante un operativo realizado en el sector de Brisas del Golf, corregimiento de Rufina Alfaro, en el distrito de San Miguelito.
-
-Según informó la institución policial este miércoles, la ciudadana era requerida por el delito contra la libertad individual, en la modalidad de secuestro.
-
-Las autoridades panameñas no revelaron la identidad ni la edad de la detenida, tampoco ofrecieron detalles sobre las circunstancias del secuestro por el cual era requerida.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795661313/noticias/articles/20261126_024833_article.jpg" type="image/jpeg"/>
-    <pubDate>Thu, 26 Nov 2026 02:49:18 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261126024918</guid>
   </item>
 </channel>
 </rss>
