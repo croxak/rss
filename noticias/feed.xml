@@ -7,14 +7,27 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Thu, 03 Dec 2026 15:01:49 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 15:07:40 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <item>
+    <title><![CDATA[Abinader viaja este jueves a la Florida para participar en gala de fundación de Romeos Santos]]></title>
+    <link>https://listindiario.com/la-republica/20261203/abinader-viaja-jueves-participar-gala-fundacion-romeos-santos_932474.html</link>
+    <description><![CDATA[El presidente Luis Abinader asistirá este jueves a la gala inaugural de la Fundación Los Santos en Hollywood, Florida. Este evento, organizado por Romeo Santos, busca apoyar a niños con condiciones especiales de salud.
+
+Abinader será el orador principal y entre los homenajeados estarán David “Big Papi” Ortiz, Carlos “Carlito” Fuente y Marvin Shanken. La gala incluirá una recepción, cena y subastas.
+
+El presidente regresará al país el viernes para participar en la clausura de la Conferencia Internacional Anticorrupción en Punta Cana.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796310408/noticias/articles/20261203_150648_article.jpg" type="image/jpeg"/>
+    <pubDate>Thu, 03 Dec 2026 15:07:40 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261203150740</guid>
+  </item>
+
+  <item>
     <title><![CDATA[MP realizó compras controladas y se enfrentó a tiros a la red “Glizzy Zaza” antes de desmantelarla]]></title>
     <link>https://listindiario.com/la-republica/justicia/20261202/mp-realizo-compras-controladas-tuvo-episodios-violentos-desmantelar-red-glizzy-zaza_932403.html</link>
     <description><![CDATA[El Ministerio Público desmanteló la red "Glizzy Zaza" tras realizar compras controladas y enfrentarse a tiros con sus miembros. La operación, que duró dos años, incluyó enfrentamientos violentos y homicidios.
@@ -1407,23 +1420,6 @@ El Indotel proyecta recibir RD$5,560.42 millones en ingresos líquidos entre 202
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795794405/noticias/articles/20261127_154645_article.jpg" type="image/jpeg"/>
     <pubDate>Fri, 27 Nov 2026 15:47:17 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261127154717</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Hackers vulneraron la principal plataforma de computación en la nube de la Fuerza Aérea de EE. UU., asegura Reuters]]></title>
-    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261127152819</link>
-    <description><![CDATA[Hackers vulneraron la plataforma de computación en la nube insignia de la Fuerza Aérea de Estados Unidos, Cloud One , afirmó Reuters la mañana de este viernes 27 de noviembre. De acuerdo con el medio, esto “podría poner en peligro una gran franja de datos tácticos, de personal y logísticos confidenciales”.
-
-La violación a la plataforma se descubrió en el último mes más o menos durante el trabajo para actualizar el sistema, manifestaron a Reuters tres personas familiarizadas con el caso.
-
-En un comunicado a Reuters, la Fuerza Aérea estadounidense dijo que "no comenta sobre la postura de seguridad, las vulnerabilidades o el estado operativo de redes y sistemas específicos. Continuamente tomamos medidas prudentes para proteger la información, los sistemas y las capacidades de la misión del Departamento (de la Fuerza Aérea)".
-
-De acuerdo con el medio, el Cloud One fue iniciado en 2017 y estaba destinado a servir como una ventanilla única para las necesidades IT de la Fuerza Aérea, combinando los recursos de cuatro operadores, Microsoft, Amazon, Oracle y Alphabet, para impulsar decenas de aplicaciones, incluidas las que administran los datos de personal y el pago o la logística y el mantenimiento.
-
-Cloud One se encuentra entre las plataformas de nube más grandes de los militares estadounidenses, según dos de las fuentes. "Una brecha aquí es un gran problema", dijo una de las fuentes citadas por Reuters.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795793250/noticias/articles/20261127_152730_article.jpg" type="image/jpeg"/>
-    <pubDate>Fri, 27 Nov 2026 15:28:19 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261127152819</guid>
   </item>
 </channel>
 </rss>
