@@ -7,14 +7,25 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Fri, 04 Dec 2026 15:20:44 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 15:28:46 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <item>
+    <title><![CDATA[Ministro de Defensa dice está estable el militar al que le falló el paracaídas en Dajabón]]></title>
+    <link>https://listindiario.com/la-republica/20261204/encuentra-estable-militar-le-fallo-paracaidas-practica-frontera_932614.html</link>
+    <description><![CDATA[El ministro de Defensa, teniente general Carlos Antonio Fernández Onofre, confirmó que Ventura Rosario, un raso de la Fuerza Aérea, está estable después de que su paracaídas fallara durante entrenamientos en Dajabón. El soldado está siendo evaluado en el Homs en Santiago.
+
+A pesar del incidente, los ejercicios militares en la frontera continuarán. Estos ejercicios permiten a los soldados y cadetes conocer el terreno donde operarán al graduarse de la academia.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796398072/noticias/articles/20261204_152752_article.jpg" type="image/jpeg"/>
+    <pubDate>Fri, 04 Dec 2026 15:28:46 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261204152846</guid>
+  </item>
+
+  <item>
     <title><![CDATA[ADP dispone retomar horario habitual de clases a partir del lunes 7 de diciembre]]></title>
     <link>https://www.diariolibre.com/actualidad/educacion/2026/12/04/escuelas-retomaran-su-horario-habitual-tras-disposicion-de-la-adp/3740056</link>
     <description><![CDATA[La Asociación Dominicana de Profesores (ADP) ha dispuesto que los centros educativos del país retomen el horario habitual de clases a partir del lunes 7 de diciembre. Esta decisión fue tomada durante el tercer Pleno Nacional Ordinario de Dirigentes.
@@ -1395,21 +1406,6 @@ La embarcación, de 74.6 metros de eslora, permanece varada a unos 300 metros de
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795885646/noticias/articles/20261128_170725_article.jpg" type="image/jpeg"/>
     <pubDate>Sat, 28 Nov 2026 17:09:34 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261128170934</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Arrestan en Panamá a colombiano procedente de Punta Cana buscado por EE. UU. por narcotráfico]]></title>
-    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261128170437</link>
-    <description><![CDATA[Las autoridades panameñas arrestaron en el Aeropuerto Internacional de Tocumen a un ciudadano colombiano, conocido con los alias de «Vaca» o «Vaquita», quien mantenía una notificación roja de Interpol por presuntos delitos relacionados con el narcotráfico.
-
-El extranjero había salido desde Punta Cana, República Dominicana, y tenía previsto continuar su viaje hacia Medellín, Colombia, cuando fue identificado por inspectores del Servicio Nacional de Migración de Panamá.
-
-De acuerdo con la Policía Nacional panameña, el colombiano es requerido por un tribunal federal de Estados Unidos por su presunta participación en una conspiración para fabricar y distribuir cocaína con destino a territorio estadounidense, así como por conspiración para poseer y distribuir sustancias controladas.
-
-Tras su detención, fue trasladado a la sede de la Dirección de Investigación Judicial (DIJ) para continuar con los trámites correspondientes al requerimiento de la justicia estadounidense.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795885420/noticias/articles/20261128_170340_article.jpg" type="image/jpeg"/>
-    <pubDate>Sat, 28 Nov 2026 17:04:37 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261128170437</guid>
   </item>
 </channel>
 </rss>
