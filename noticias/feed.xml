@@ -7,14 +7,27 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Fri, 04 Dec 2026 13:00:37 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 13:22:59 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+    <title><![CDATA[Arrestan en Brasil a dominicano que intentaba viajar a Francia con un presunto pasaporte falso]]></title>
+    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261204132259</link>
+    <description><![CDATA[La Policía Federal brasileña informó que arrestó en flagrancia a un ciudadano dominicano cuando intentaba abordar un vuelo hacia Francia desde el Aeropuerto Internacional de São Paulo–Guarulhos. Según la autoridad, el hombre utilizó un pasaporte costarricense que fue identificado como falso.
+
+El arresto figura en un balance publicado el 2 de diciembre sobre controles realizados entre el 24 y el 30 de noviembre. El mismo comunicado recoge incautaciones de drogas en intervenciones separadas; al dominicano solo se le atribuyó el presunto uso del documento falso.
+
+La Policía Federal no divulgó su identidad, la fecha exacta del arresto ni si compareció ante un tribunal.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796390525/noticias/articles/20261204_132203_article.jpg" type="image/jpeg"/>
+    <pubDate>Fri, 04 Dec 2026 13:22:59 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261204132259</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Interceptan en Rumanía a tres hombres buscados por Chequia que viajaban hacia Punta Cana]]></title>
     <link>https://eltestigo.com/?rss_id=eltestigo-news-20261204130037</link>
     <description><![CDATA[La Policía de Fronteras de Rumanía interceptó el 2 de diciembre a tres ciudadanos checos buscados por las autoridades de su país. Los hombres se disponían a abordar un vuelo hacia Múnich, Alemania, con Punta Cana, República Dominicana, como destino final. Durante el control, presentaron pasaportes checos que, según la policía, no eran auténticos.
@@ -1393,19 +1406,6 @@ La Policía Nacional entregó a Ejen a la Dirección General de Migración para 
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795883914/noticias/articles/20261128_163834_article.jpg" type="image/jpeg"/>
     <pubDate>Sat, 28 Nov 2026 16:39:10 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261128163910</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[EE.UU. ofrece acuerdo de culpabilidad a Rafael Caro Quintero]]></title>
-    <link>https://elnuevodiario.com.do/ee-uu-ofrece-acuerdo-de-culpabilidad-a-rafael-caro-quintero/</link>
-    <description><![CDATA[La Fiscalía de Estados Unidos ha presentado una oferta de acuerdo de culpabilidad a Rafael Caro Quintero, fundador del extinto Cártel de Guadalajara. Los abogados del narcotraficante revisarán la propuesta antes de tomar una decisión.
-
-El juicio de Caro Quintero sigue programado para el 8 de marzo de 2027. Enfrenta cargos por narcotráfico y conspiración para cometer asesinato, relacionados con el secuestro y asesinato del agente de la DEA Enrique "Kiki" Camarena en 1985.
-
-Caro Quintero fue recapturado en 2022 y trasladado a Estados Unidos en 2025 junto con otros reclusos reclamados por las autoridades estadounidenses.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795883769/noticias/articles/20261128_163604_article.jpg" type="image/jpeg"/>
-    <pubDate>Sat, 28 Nov 2026 16:36:43 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261128163643</guid>
   </item>
 </channel>
 </rss>
