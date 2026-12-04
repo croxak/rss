@@ -7,14 +7,27 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Fri, 04 Dec 2026 18:26:50 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 18:53:50 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      <item>
+    <title><![CDATA[Condenan a 6 meses de prisión a John Bolton, exasesor de Trump, por su manejo indebido de información clasificada]]></title>
+    <link>https://www.telemundo.com/noticias/noticias-telemundo/justicia/john-bolton-exasesor-de-trump-sentenciado-informacion-seguridad-rcna612801</link>
+    <description><![CDATA[John Bolton, quien fue asesor de seguridad de Donald Trump, ha sido condenado a seis meses de prisión por manejar indebidamente información clasificada. Se declaró culpable de retener y compartir ilegalmente información de seguridad nacional, aunque negó haber divulgado información clasificada.
+
+La condena incluye una multa por compartir información sensible en correos electrónicos con familiares. Los fiscales señalan que un ciberatacante vinculado a Irán accedió a su cuenta personal, exponiendo secretos nacionales.
+
+Bolton ha denunciado que el caso en su contra es una posible revancha de Trump, afirmando que se ha convertido en un objetivo del Departamento de Justicia.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796410322/noticias/articles/20261204_185202_article.jpg" type="image/jpeg"/>
+    <pubDate>Fri, 04 Dec 2026 18:53:50 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261204185350</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Díaz-Canel denuncia violación del espacio aéreo de Cuba tras sobrevuelo de avioneta]]></title>
     <link>https://grupoanimal.mx/internacional/diaz-canel-denuncia-violacion-espacio-aereo-cuba-avioneta-panfletos</link>
     <description><![CDATA[El presidente cubano, Miguel Díaz-Canel, denunció una violación del espacio aéreo de Cuba después de que una avioneta sobrevolara La Habana y arrojara volantes con mensajes a favor de libertades civiles y elecciones libres. 
@@ -1419,21 +1432,6 @@ Se encontraron equipos para modificar armas y alterar numeraciones. Se retuviero
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795889104/noticias/articles/20261128_180504_article.webp" type="image/webp"/>
     <pubDate>Sat, 28 Nov 2026 18:06:01 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261128180601</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Haití: «Bukele ha infundido en las fuerzas del orden el deseo de llevar a cabo operaciones»]]></title>
-    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261128180334</link>
-    <description><![CDATA[La intervención militar impulsada por el presidente salvadoreño, Nayib Bukele, ha revitalizado las operaciones de las fuerzas de seguridad haitianas contra las pandillas y contribuido al retroceso de las organizaciones criminales en algunos sectores de Puerto Príncipe, según un reportaje publicado este sábado por France 24.
-
-El medio francés señala que, después de permanecer durante años desplazados por la violencia, algunos residentes han comenzado a regresar a sus viviendas, muchas de ellas devastadas por las organizaciones criminales.
-
-Desde finales de octubre, El Salvador ha desplegado más de 2,000 militares en Haití, en una intervención que ha coincidido con la intensificación de las operaciones de las fuerzas de seguridad haitianas contra los grupos armados.
-
-No obstante, France 24 advierte que las pandillas continúan ejerciendo control sobre parte de la población y mantienen su capacidad de generar violencia.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795888974/noticias/articles/20261128_180254_article.jpg" type="image/jpeg"/>
-    <pubDate>Sat, 28 Nov 2026 18:03:34 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261128180334</guid>
   </item>
 </channel>
 </rss>
