@@ -7,14 +7,27 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Sat, 05 Dec 2026 21:30:45 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 21:35:28 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  <item>
+    <title><![CDATA[Nidal Hasan, autor del tiroteo en Fort Hood, fue ejecutado por un pelotón de fusilamiento]]></title>
+    <link>https://cnnespanol.cnn.com/2026/12/05/eeuu/nidal-hasan-ejecucion-fort-hood-trax</link>
+    <description><![CDATA[Nidal Hasan, responsable del tiroteo en Fort Hood, fue ejecutado por un pelotón de fusilamiento, siendo la primera vez desde la Segunda Guerra Mundial que las Fuerzas Armadas de EE.UU. utilizan este método. Hasan fue declarado muerto a la 1:17 p.m. en Fort Hood, Texas.
+
+La ejecución fue presenciada por personal militar autorizado, representantes legales, víctimas y familiares, y miembros de los medios de comunicación. La Corte Suprema rechazó una solicitud de emergencia de Hasan para detener la ejecución.
+
+Hasan, de 56 años, era psiquiatra del Ejército en el momento del tiroteo de 2009.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796506479/noticias/articles/20261205_213439_article.jpg" type="image/jpeg"/>
+    <pubDate>Sat, 05 Dec 2026 21:35:28 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261205213528</guid>
+  </item>
+
+  <item>
     <title><![CDATA[OEA designa a Roberto Álvarez como jefe de misión electoral en Guatemala]]></title>
     <link>https://listindiario.com/la-republica/20261205/segundo-dominicano-liderar-mision-observacion-electoral-oea-vez-sera-guatemala_932722.html</link>
     <description><![CDATA[Roberto Álvarez Gil ha sido designado como jefe de la Misión de Observación Electoral de la OEA en Guatemala. La elección está programada para el 27 de junio de 2027.
@@ -1401,19 +1414,6 @@ Nacido en Azua de Compostela, Calderón fue hijo de José Antonio Calderón Mato
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796041405/noticias/articles/20261130_122325_article.jpg" type="image/jpeg"/>
     <pubDate>Mon, 30 Nov 2026 12:24:25 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261130122425</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[La derrota de Pedro Sánchez en España marca el fin de una era para Europa]]></title>
-    <link>https://listindiario.com/las-mundiales/espana/20261129/derrota-pedro-sanchez-espana-marca-europa_931977.html</link>
-    <description><![CDATA[Pedro Sánchez ha sido derrotado en las elecciones de España, marcando el fin de sus ocho años en el poder. Llegó al gobierno en 2018 tras una moción de censura y fue conocido por sus reformas sociales y políticas migratorias abiertas.
-
-Durante su mandato, enfrentó desafíos como la pandemia de covid-19 y las inundaciones de Valencia en 2024. También hubo investigaciones de corrupción que afectaron a su entorno cercano.
-
-El Partido Popular, junto con Vox, podría formar una mayoría, lo que genera preocupación entre los simpatizantes de Sánchez por un posible retroceso en las políticas progresistas.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1795999183/noticias/articles/20261130_003942_article.jpg" type="image/jpeg"/>
-    <pubDate>Mon, 30 Nov 2026 00:43:11 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261130004311</guid>
   </item>
 </channel>
 </rss>
