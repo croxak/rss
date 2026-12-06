@@ -7,14 +7,27 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Sun, 06 Dec 2026 16:25:49 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 16:41:01 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <item>
+    <title><![CDATA[Vaguada generará lluvias en varias provincias y ráfagas de viento este domingo, dice Indomet]]></title>
+    <link>https://noticiassin.com/pais/clima/2026/12/06/vaguada-traera-lluvias-y-rafagas-de-viento-este-domingo-en-varias-provincias-2183369/</link>
+    <description><![CDATA[Este domingo, una vaguada al norte del país generará aguaceros locales y ráfagas de viento en varias provincias de la República Dominicana. Durante la mañana, se esperan precipitaciones en el litoral costero del Atlántico, disminuyendo gradualmente.
+
+Por la tarde, se prevén lluvias en Samaná, María Trinidad Sánchez, Monseñor Nouel, La Vega, Sánchez Ramírez, San Pedro de Macorís, Monte Plata, San Cristóbal, San Juan, Elías Piña, Santiago Rodríguez y el Gran Santo Domingo. Las temperaturas oscilarán entre 23 °C y 33 °C.
+
+En la costa caribeña, se recomienda a pequeñas embarcaciones permanecer en puerto debido al oleaje peligroso.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796575206/noticias/articles/20261206_164005_article.webp" type="image/webp"/>
+    <pubDate>Sun, 06 Dec 2026 16:41:01 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261206164101</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Hacienda aclara que ampliación del límite de emisión de deuda pública no implica emitir más deuda]]></title>
     <link>https://n.com.do/2026/12/06/hacienda-aclara-que-ampliacion-del-limite-de-emision-de-deuda-publica-no-implica-emitir-mas-deuda/</link>
     <description><![CDATA[El Ministerio de Hacienda y Economía ha aclarado que la modificación a la Ley núm. 100-25 sobre emisión de deuda pública tiene como objetivo adecuar el límite máximo de emisión a las previsiones del Presupuesto General del Estado 2026 modificado.
@@ -1403,21 +1416,6 @@ El dominicano quedó a disposición de la Dirección de Asuntos Internacionales 
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796048228/noticias/articles/20261130_141707_article.jpg" type="image/jpeg"/>
     <pubDate>Mon, 30 Nov 2026 14:17:43 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261130141743</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Autopsia de Melissa Medina revela concentración de cocaína 12 veces superior a la mediana de un estudio de muertes por intoxicación]]></title>
-    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261130140713</link>
-    <description><![CDATA[El informe de autopsia de Melissa Medina Beal, de 22 años, revela que la joven presentaba una concentración de cocaína de 1,599 nanogramos por mililitro de sangre y 1,010 nanogramos por mililitro de orina, niveles que los médicos forenses calificaron como letales.
-
-Para dimensionar el hallazgo, un estudio publicado en 2014 en la revista científica Journal of Analytical Toxicology registró una concentración mediana de 130 nanogramos por mililitro de sangre en fallecidos por intoxicación con drogas en casos relacionados con cocaína. La concentración detectada en Medina superaba aproximadamente 12 veces ese valor.
-
-Los análisis toxicológicos también arrojaron resultados positivos para anfetaminas y detectaron trazas de clorhidrato de cocaína en las cavidades oral y vaginal, así como en la región anal.
-
-El Instituto Nacional de Patología Forense clasificó el fallecimiento como una muerte violenta y concluyó que la víctima no pudo haberse administrado por sí misma la sustancia.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796047586/noticias/articles/20261130_140626_article.jpg" type="image/jpeg"/>
-    <pubDate>Mon, 30 Nov 2026 14:07:13 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261130140713</guid>
   </item>
 </channel>
 </rss>
