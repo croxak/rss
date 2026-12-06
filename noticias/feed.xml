@@ -7,14 +7,29 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Sun, 06 Dec 2026 16:20:10 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 16:23:38 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          <item>
+    <title><![CDATA[República Dominicana donará 5 vehículos blindados para operación militar en Haití]]></title>
+    <link>https://eldia.com.do/republica-dominicana-donara-5-vehiculos-blindados-para-despliegue-militar-en-haiti/</link>
+    <description><![CDATA[El Gobierno dominicano donará cinco vehículos blindados a la Fuerza Armada de El Salvador para apoyar la operación militar en Haití. Estos vehículos son fabricados en la República Dominicana, en la provincia de San Cristóbal.
+
+El vicepresidente de El Salvador, Félix Ulloa Garay, informó que no hay información oficial sobre el paradero de cuatro soldados desaparecidos desde el 18 de octubre de 2026. La búsqueda continúa, rechazando intentos de engaño con cuerpos calcinados.
+
+La operación de rescate en Haití es voluntaria, permitiendo a los soldados regresar cuando lo deseen. El 90% de los recursos provienen del Presupuesto de la Nación de El Salvador, con un 10% de cooperación logística internacional.
+
+Ulloa Garay expresó su deseo de que la crisis en Haití se resuelva y reconoció la carga que representa la inmigración para los servicios públicos en la República Dominicana.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796574165/noticias/articles/20261206_162244_article.webp" type="image/webp"/>
+    <pubDate>Sun, 06 Dec 2026 16:23:38 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261206162338</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Salud Pública confirma primera persona positiva al cólera y la primera muerte por dengue en RD]]></title>
     <link>https://listindiario.com/la-republica/20261206/salud-publica-confirma-primera-muerte-dengue-primera-persona-positiva-colera_932762.html</link>
     <description><![CDATA[El Ministerio de Salud Pública de República Dominicana ha confirmado el primer caso de cólera y la primera muerte por dengue en 2026. Durante la semana 46, se reportaron 56 nuevos casos de dengue, alcanzando un total de 767 casos en el año. La mayoría de los casos se concentran en La Altagracia, Santo Domingo y La Romana.
@@ -1401,19 +1416,6 @@ Medrano denunció obstáculos para preparar la defensa, como la vigilancia de un
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796046511/noticias/articles/20261130_134830_article.jpg" type="image/jpeg"/>
     <pubDate>Mon, 30 Nov 2026 13:49:13 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261130134913</guid>
-  </item>
-
-  <item>
-    <title><![CDATA["España sabrá encontrar otra vez el camino del progreso": Pedro Sánchez dimite como líder del PSOE]]></title>
-    <link>https://www.dw.com/es/pedro-sánchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral/a-80096519</link>
-    <description><![CDATA[Pedro Sánchez ha dimitido como líder del PSOE y presidente de la Internacional Socialista, y no recogerá su acta de diputado tras las elecciones del 29 de noviembre de 2026. En su comparecencia, Sánchez afirmó que España encontrará el camino del progreso sin él al frente.
-
-El Partido Popular (PP) ganó las elecciones con 132 escaños, junto con VOX que obtuvo 52, logrando una mayoría absoluta de 184 escaños. Una gestora tomará las riendas del PSOE hasta la renovación de su dirección.
-
-Sánchez felicitó al líder del PP, Alberto Núñez Feijóo, por su victoria. El PSOE, que pasará a la oposición, fue el segundo partido más votado con 116 escaños.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796042859/noticias/articles/20261130_124738_article.jpg" type="image/jpeg"/>
-    <pubDate>Mon, 30 Nov 2026 12:48:57 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261130124857</guid>
   </item>
 </channel>
 </rss>
