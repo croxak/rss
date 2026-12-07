@@ -7,14 +7,25 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Mon, 07 Dec 2026 12:35:58 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 12:38:39 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          <item>
+    <title><![CDATA[EE.UU. derriba por error uno de sus propios cazas F-16 cerca del estrecho de Ormuz]]></title>
+    <link>https://www.dw.com/es/eeuu-derriba-por-error-uno-de-sus-propios-cazas-f-16-cerca-de-ormuz/a-80154222</link>
+    <description><![CDATA[Estados Unidos derribó accidentalmente uno de sus cazas F-16 cerca del estrecho de Ormuz. El Comando Central de Estados Unidos (CENTCOM) explicó que el piloto tuvo que eyectarse de emergencia después de ser señalado por error como un blanco por otra aeronave estadounidense.
+
+El incidente se produjo en un entorno operativo cambiante tras ataques de drones y misiles por parte de Irán. El piloto está en buenas condiciones y se está realizando una investigación completa. El presidente Donald Trump sugirió que el avión podría haber sido alcanzado por Irán o haber tenido un problema técnico.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796647055/noticias/articles/20261207_123735_article.jpg" type="image/jpeg"/>
+    <pubDate>Mon, 07 Dec 2026 12:38:39 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261207123839</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Policía arresta a dos hombres por doble homicidio en Galván, Bahoruco]]></title>
     <link>https://n.com.do/2026/12/06/policia-arresta-dos-hombres-doble-homicidio-galvan-bahoruco/</link>
     <description><![CDATA[La Policía Nacional detuvo a dos hombres en relación con un doble homicidio en Galván, Bahoruco. Los arrestados son Reibin Orlando Montilla Santana, alias Rey, y Francisco Pie, alias Mula o El Haitiano.
@@ -1379,21 +1390,6 @@ Fuente: Diario Libre - Edward Fernández]]></description>
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796061120/noticias/articles/20261130_175200_article.jpg" type="image/jpeg"/>
     <pubDate>Mon, 30 Nov 2026 17:52:32 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261130175232</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Incendio afectó fábrica de cigarros La Flor Dominicana en Tamboril]]></title>
-    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261130172224</link>
-    <description><![CDATA[Un incendio afectó la mañana de este lunes las instalaciones de la reconocida fabricante de cigarros La Flor Dominicana, ubicada en el municipio de Tamboril, provincia Santiago, provocando daños en su departamento de empaquetado.
-
-A través de un comunicado, la empresa confirmó que ninguno de sus empleados resultó lesionado y advirtió que los trabajos de reconstrucción podrían ocasionar retrasos en la producción.
-
-El Cuerpo de Bomberos de Tamboril, en coordinación con la Policía Nacional, inició las investigaciones para determinar las causas del siniestro.
-
-Hasta el momento, no se ha informado sobre la magnitud de las pérdidas económicas ocasionadas por el incendio.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796059311/noticias/articles/20261130_172151_article.jpg" type="image/jpeg"/>
-    <pubDate>Mon, 30 Nov 2026 17:22:24 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261130172224</guid>
   </item>
 </channel>
 </rss>
