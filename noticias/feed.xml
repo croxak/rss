@@ -7,14 +7,25 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Mon, 07 Dec 2026 18:14:50 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 21:53:29 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+    <title><![CDATA[Poder Ejecutivo autoriza extradición de excandidato a alcalde de Barahona por narcotráfico]]></title>
+    <link>https://www.diariolibre.com/actualidad/nacional/2026/12/07/poder-ejecutivo-autoriza-extradicion-de-noe-sterling-villalon/3742710</link>
+    <description><![CDATA[El Poder Ejecutivo ha autorizado la extradición de Noé Martín Sterling Villalón, excandidato a la Alcaldía de Barahona, a Estados Unidos. Está acusado de cargos relacionados con la fabricación y distribución de cocaína.
+
+La extradición fue dispuesta mediante el Decreto 866-26 y Sterling Villalón aceptó voluntariamente su entrega a las autoridades estadounidenses. Fue arrestado en el Distrito Nacional por presuntos vínculos con una organización de narcotráfico internacional.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796680359/noticias/articles/20261207_215239_article.jpg" type="image/jpeg"/>
+    <pubDate>Mon, 07 Dec 2026 21:53:29 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261207215329</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Vuelven a aplazar audiencia de coerción contra El Chey por muerte de Melissa Medina]]></title>
     <link>https://elnuevodiario.com.do/vuelven-a-aplazar-audiencia-de-coercion-contra-el-chey-por-muerte-de-melissa-medina/</link>
     <description><![CDATA[El juez Rigoberto Sena ha decidido aplazar la audiencia de medida de coerción contra Eliezer Salvador, conocido como "El Chey", para el próximo jueves a las 2:00 de la tarde. Salvador está vinculado a la muerte de Melissa Medina Beal, de 22 años.
@@ -1421,23 +1432,6 @@ El comunicado oficial señala que estará sujeto a deportación después de cump
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796133159/noticias/articles/20261201_135238_article.jpg" type="image/jpeg"/>
     <pubDate>Tue, 01 Dec 2026 13:53:12 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261201135312</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[El Banco Central mantiene su tasa de política monetaria en 5.50 % anual]]></title>
-    <link>https://elnuevodiario.com.do/el-banco-central-mantiene-su-tasa-de-politica-monetaria-en-5-50-anual/</link>
-    <description><![CDATA[El Banco Central de la República Dominicana ha decidido mantener su tasa de política monetaria en 5.50 % anual por cuarto mes consecutivo. Esta decisión se basa en la reciente disminución de los precios del petróleo y un aumento en la producción mundial de crudo.
-
-Las tasas Repos a 1 día y de depósitos remunerados seguirán en 6.00 % y 4.75 % anual, respectivamente. A nivel internacional, persiste una elevada incertidumbre debido a posibles cambios en la política comercial de Estados Unidos y la volatilidad en los mercados financieros.
-
-En el ámbito nacional, se espera que la inflación interanual alcance el rango meta de 4.0 % ± 1.0 % en noviembre. La economía de Estados Unidos muestra un crecimiento del 2.3 % interanual en el tercer trimestre.
-
-El precio del petróleo intermedio de Texas ha disminuido de 104 a 83 dólares por barril entre octubre y noviembre. La inflación interanual en República Dominicana se ha reducido de 5.67 % en junio a 5.14 % en octubre, influenciada por subsidios gubernamentales.
-
-La actividad económica del país ha crecido un 5.4 % interanual en octubre y un 4.7 % acumulado en los primeros diez meses del año. Se proyecta que la economía dominicana generará divisas por 50,700 millones de dólares en 2026.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796132697/noticias/articles/20261201_134457_article.jpg" type="image/jpeg"/>
-    <pubDate>Tue, 01 Dec 2026 13:46:03 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261201134603</guid>
   </item>
 </channel>
 </rss>
