@@ -7,14 +7,27 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Mon, 07 Dec 2026 15:32:08 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 15:46:25 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <item>
+    <title><![CDATA[Congreso de EE. UU. plantea destinar US$25 millones a la seguridad de República Dominicana]]></title>
+    <link>https://www.diariolibre.com/politica/general/2026/12/07/eeuu-analiza-papel-de-republica-dominicana-en-seguridad-nacional/3741730</link>
+    <description><![CDATA[El Congreso de EE. UU. está evaluando destinar 25 millones de dólares a la seguridad de República Dominicana. Esta iniciativa es parte de un proyecto de ley que busca fortalecer la cooperación con países del Caribe para combatir el crimen organizado y mejorar la seguridad ciudadana.
+
+El proyecto, impulsado por el congresista Mario Díaz-Balart, prioriza a países ubicados en rutas de tránsito de drogas hacia Estados Unidos y afectados por la crisis haitiana. La Cámara de Representantes ya aprobó el proyecto, pero aún está pendiente en el Senado.
+
+Fuente: Diario Libre - Jesús Vasquez]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796658323/noticias/articles/20261207_154522_article.jpg" type="image/jpeg"/>
+    <pubDate>Mon, 07 Dec 2026 15:46:25 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261207154625</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Autoferia Popular 2026 registra RD$19,800 millones en solicitudes de financiamiento]]></title>
     <link>https://eltestigo.com/?rss_id=eltestigo-news-20261207153208</link>
     <description><![CDATA[El Banco Popular Dominicano informó que la trigésima primera edición de Autoferia Popular, celebrada del 1 al 6 de diciembre, registró solicitudes de financiamiento por RD$19,800 millones para la adquisición de 9,753 vehículos, de los cuales RD$8,300 millones corresponden a financiamientos aprobados, según resultados preliminares al momento del corte.
@@ -1407,19 +1420,6 @@ El tribunal ha fijado la audiencia para las 9:00 de la mañana, donde se espera 
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796063770/noticias/articles/20261130_183610_article.webp" type="image/webp"/>
     <pubDate>Mon, 30 Nov 2026 18:42:06 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261130184206</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Policía no confirma arresto de capitán vinculado a doble muerte en Los Ríos]]></title>
-    <link>https://noticiassin.com/pais/nacional/2026/11/30/policia-no-confirma-arresto-de-capitan-vinculado-a-doble-muerte-en-los-rios-2179627/</link>
-    <description><![CDATA[El vocero de la Policía Nacional, Diego Pesqueira, informó este lunes que la Dirección de Comunicaciones Estratégicas de la institución no ha recibido información que confirme el supuesto arresto del capitán de la Armada John Eric Castillo, vinculado a la muerte de una mujer y su hijo en el sector Los Ríos, del Distrito Nacional.
-
-Pesqueira exhortó a los medios de comunicación y a las plataformas digitales a esperar las informaciones oficiales sobre el caso.
-
-«Todavía nosotros no tenemos esa información, así que queremos exhortar a los medios y las plataformas digitales a esperar las informaciones oficiales», manifestó.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796062515/noticias/articles/20261130_181514_article.webp" type="image/webp"/>
-    <pubDate>Mon, 30 Nov 2026 18:17:01 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261130181701</guid>
   </item>
 </channel>
 </rss>
