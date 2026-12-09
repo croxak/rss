@@ -7,14 +7,27 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Wed, 09 Dec 2026 19:51:58 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 20:21:45 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  <item>
+    <title><![CDATA[La Fed sube las tasas de interés en un cuarto de punto porcentual y prevé otras alzas en 2027]]></title>
+    <link>https://www.bloomberglinea.com/mundo/estados-unidos/la-fed-sube-las-tasas-de-interes-en-un-cuarto-de-punto-porcentual-y-preve-otras-alzas-en-2027/</link>
+    <description><![CDATA[La Reserva Federal ha decidido aumentar las tasas de interés en un cuarto de punto porcentual, ubicándolas entre el 4% y el 4,25%. Se anticipan más subidas en 2027 para controlar la inflación.
+
+El presidente de la Fed, Kevin Warsh, destacó la fortaleza de la economía, pero advirtió sobre el impacto corrosivo de la inflación en los hogares. A pesar de las presiones del presidente Donald Trump para reducir las tasas, la Fed sigue enfocada en su objetivo de inflación.
+
+Tras la decisión, los rendimientos de los bonos del Tesoro y el dólar mostraron variaciones, mientras que el S&P 500 cayó.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796847665/noticias/articles/20261209_202104_article.jpg" type="image/jpeg"/>
+    <pubDate>Wed, 09 Dec 2026 20:21:45 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261209202145</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Ministerio Público pide presentación periódica para «Lil Naay» en caso de red criminal Glizzy Zazza]]></title>
     <link>https://ntelemicro.com/ministerio-publico-pide-presentacion-periodica-para-lil-naay-en-caso-de-red-criminal-glizzy-zazza/</link>
     <description><![CDATA[El Ministerio Público ha solicitado que Almánzar Reyes, conocido como «Lil Naay», se presente periódicamente ante los fiscales en el caso de la red criminal Glizzy Zazza. Esta solicitud fue presentada por el fiscal Eduardo Velásquez ante el juez Emmanuel López.
@@ -1384,21 +1397,6 @@ Fuente: Listín Diario - Josue Batista Ramirez]]></description>
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796310039/noticias/articles/20261203_150038_article.jpg" type="image/jpeg"/>
     <pubDate>Thu, 03 Dec 2026 15:01:49 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261203150149</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Matan a tiros a dirigente del PLD y a su acompañante en Bahoruco]]></title>
-    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261203145203</link>
-    <description><![CDATA[El dirigente del Partido de la Liberación Dominicana (PLD), Santo Batista Castillo, conocido como “Jabao”, fue ultimado a tiros junto a otro hombre la noche del miércoles 2 de diciembre en la provincia Bahoruco.
-
-Según informaciones preliminares, ambos se desplazaban en una motocicleta desde el municipio de Galván hacia el distrito municipal de El Salado, cuando fueron atacados por desconocidos en el tramo carretero La Cabeza de Agua. Los agresores huyeron tras perpetrar el ataque.
-
-Batista Castillo fue candidato a director de la Junta Municipal de El Salado en las pasadas elecciones municipales, con el respaldo del PLD, el Partido Revolucionario Dominicano (PRD) y Fuerza del Pueblo (FP). Su acompañante fue identificado preliminarmente como Anthony.
-
-Hasta la mañana de este jueves, las autoridades no habían divulgado la identidad de los responsables ni establecido el móvil del doble homicidio.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796309459/noticias/articles/20261203_145058_article.jpg" type="image/jpeg"/>
-    <pubDate>Thu, 03 Dec 2026 14:52:03 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261203145203</guid>
   </item>
 </channel>
 </rss>
