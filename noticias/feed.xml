@@ -7,14 +7,29 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Thu, 10 Dec 2026 19:15:40 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 19:19:55 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+    <title><![CDATA[Reportan presunto asalto en plaza comercial de Piantini; agentes del Dicrim se encuentran en el lugar]]></title>
+    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261210191955</link>
+    <description><![CDATA[Un presunto asalto fue reportado la tarde de este jueves en una plaza comercial ubicada en la calle Federico Geraldino, esquina Héctor Inchaustegui Cabral, en el sector Piantini, Distrito Nacional.
+
+En imágenes remitidas a El Testigo se observa la presencia de varios agentes de la Dirección Central de Investigación (Dicrim) de la Policía Nacional en las inmediaciones del establecimiento.
+
+Hasta el momento, las autoridades no han ofrecido información oficial sobre lo ocurrido.
+
+Noticia en desarrollo.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796930362/noticias/articles/20261210_191922_article.jpg" type="image/jpeg"/>
+    <pubDate>Thu, 10 Dec 2026 19:19:55 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261210191955</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Aplazan juicio de fondo contra hermanos Espaillat hasta el 12 de febrero de 2027]]></title>
     <link>https://noticiassin.com/pais/nacional/2026/12/10/juicio-contra-hermanos-espaillat-se-aplaza-al-12-de-febrero-de-2027-2186456/</link>
     <description><![CDATA[El juicio contra los hermanos Antonio y Maribel Espaillat ha sido aplazado para el 12 de febrero de 2027. El proceso deberá comenzar desde cero, según lo decidido por el Primer Tribunal Colegiado del Distrito Nacional.
@@ -1363,17 +1378,6 @@ Ante el deterioro de su salud, la magistrada decidió separar a Zorrilla del pro
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796421210/noticias/articles/20261204_215329_article.jpg" type="image/jpeg"/>
     <pubDate>Fri, 04 Dec 2026 21:54:38 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261204215438</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Lula al recibir premio 'Pepe Mujica': "Vamos a derrotar la extrema derecha en Suramérica"]]></title>
-    <link>https://elnuevodiario.com.do/lula-al-recibir-premio-pepe-mujica-vamos-a-derrotar-la-extrema-derecha-en-suramerica/</link>
-    <description><![CDATA[Luiz Inácio Lula da Silva, presidente de Brasil, recibió el primer premio 'Pepe Mujica' en Montevideo. En su discurso, Lula expresó que la izquierda derrotará a la extrema derecha en Suramérica y dedicó el homenaje al pueblo brasileño.
-
-Lucía Topolansky, viuda de José Mujica, entregó el premio a Lula, resaltando su trayectoria y compromiso con los valores que guiaron la vida de Mujica. La Fundación José 'Pepe' Mujica creó este reconocimiento para destacar la coherencia y el compromiso con la justicia social.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796420632/noticias/articles/20261204_214335_article.jpg" type="image/jpeg"/>
-    <pubDate>Fri, 04 Dec 2026 21:52:09 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261204215209</guid>
   </item>
 </channel>
 </rss>
