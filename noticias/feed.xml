@@ -7,14 +7,31 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Thu, 10 Dec 2026 14:38:56 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 15:50:46 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <item>
+    <title><![CDATA[Dominicana es acusada de presunto robo de identidad y fraude en Pensilvania]]></title>
+    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261210155046</link>
+    <description><![CDATA[Un gran jurado federal del Distrito Medio de Pensilvania, Estados Unidos, presentó cargos contra Yomely María Abreu Peralta, dominicana de 34 años, por presunto robo de identidad y fraude relacionado con la posesión de documentos migratorios falsificados.
+
+Según el Departamento de Justicia, la investigación se inició el pasado 11 de noviembre, tras una parada de tránsito en la que las autoridades detectaron que la dominicana portaba documentación migratoria vencida desde mayo de 2020.
+
+Investigaciones posteriores realizadas por agentes del Servicio de Inmigración y Control de Aduanas (ICE) revelaron que Abreu Peralta presuntamente poseía dos tarjetas migratorias falsificadas y una tarjeta fraudulenta del Seguro Social.
+
+De ser declarada culpable, la dominicana enfrenta una pena máxima contemplada por la legislación federal de hasta 60 años de prisión, además de multas y libertad supervisada.
+
+El caso forma parte de la Operación Take Back America, una iniciativa del Gobierno estadounidense contra la inmigración irregular y la criminalidad transnacional.]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796917790/noticias/articles/20261210_154949_article.jpg" type="image/jpeg"/>
+    <pubDate>Thu, 10 Dec 2026 15:50:46 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261210155046</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Vocero de la Policía pide disculpas públicas por retención de periodistas de RNN y explica que buscaban proteger sus vidas]]></title>
     <link>https://rnn.com.do/vocero-de-la-policia-pide-disculpas-publicas-por-retencion-de-periodistas-y-explica-que-buscaban-proteger-sus-vidas/</link>
     <description><![CDATA[Diego Pesquira, vocero de la Policía Nacional, se disculpó públicamente por la retención de periodistas de RNN durante un operativo en una zona ecológica. Los comunicadores estuvieron bajo custodia por más de cuatro horas, lo que generó preocupación.
@@ -1359,19 +1376,6 @@ La mujer desapareció el 19 de febrero de 2025 tras una discusión con Adedayo. 
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796419142/noticias/articles/20261204_211901_article.jpg" type="image/jpeg"/>
     <pubDate>Fri, 04 Dec 2026 21:19:49 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261204211949</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Condenan a 6 meses de prisión a John Bolton, exasesor de Trump, por su manejo indebido de información clasificada]]></title>
-    <link>https://www.telemundo.com/noticias/noticias-telemundo/justicia/john-bolton-exasesor-de-trump-sentenciado-informacion-seguridad-rcna612801</link>
-    <description><![CDATA[John Bolton, quien fue asesor de seguridad de Donald Trump, ha sido condenado a seis meses de prisión por manejar indebidamente información clasificada. Se declaró culpable de retener y compartir ilegalmente información de seguridad nacional, aunque negó haber divulgado información clasificada.
-
-La condena incluye una multa por compartir información sensible en correos electrónicos con familiares. Los fiscales señalan que un ciberatacante vinculado a Irán accedió a su cuenta personal, exponiendo secretos nacionales.
-
-Bolton ha denunciado que el caso en su contra es una posible revancha de Trump, afirmando que se ha convertido en un objetivo del Departamento de Justicia.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796410322/noticias/articles/20261204_185202_article.jpg" type="image/jpeg"/>
-    <pubDate>Fri, 04 Dec 2026 18:53:50 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261204185350</guid>
   </item>
 </channel>
 </rss>
