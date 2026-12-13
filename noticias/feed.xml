@@ -7,14 +7,32 @@
   <link>https://eltestigo.com</link>
   <description>Noticias de El Testigo</description>
   <language>es</language>
-  <lastBuildDate>Sun, 13 Dec 2026 20:27:03 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 21:28:20 +0000</lastBuildDate>
   <atom:link rel="self" href="https://croxak.github.io/rss/noticias/feed.xml" type="application/rss+xml"/>
   <image>
     <url>https://eltestigo.com/logo.png</url>
     <title>El Testigo — Noticias</title>
     <link>https://eltestigo.com</link>
   </image>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+    <title><![CDATA[Policía asegura que los aguinaldos navideños no están prohibidos]]></title>
+    <link>https://listindiario.com/la-republica/20261213/policia-asegura-aguinaldos-navidenos-prohibidos_933618.html</link>
+    <description><![CDATA[La Policía Nacional ha aclarado que los aguinaldos navideños no están prohibidos en el país. Esta declaración surge tras denuncias sobre la interrupción de un aguinaldo en San Cristóbal.
+
+El vocero Diego Pesqueira explicó que para realizar estas actividades se necesita autorización del ayuntamiento y la no objeción del Ministerio de Interior y Policía. Además, se coordinará con las autoridades pertinentes para garantizar la seguridad.
+
+La intervención policial en San Cristóbal generó malestar entre los residentes, quienes cuestionaron la acción de los agentes durante la celebración.
+
+<div class="eltestigo-galeria">
+<figure class="wp-block-image size-large"><img src="https://res.cloudinary.com/dqbrvalg6/image/upload/v1797197255/noticias/articles/20261213_212735_article.jpg" alt="" loading="lazy"/></figure>
+<figure class="wp-block-image size-large"><img src="https://res.cloudinary.com/dqbrvalg6/image/upload/v1797197262/noticias/articles/20261213_212741_article.jpg" alt="" loading="lazy"/></figure>
+</div>]]></description>
+    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1797197237/noticias/articles/20261213_212716_article.jpg" type="image/jpeg"/>
+    <pubDate>Sun, 13 Dec 2026 21:28:20 +0000</pubDate>
+    <guid isPermaLink="false">eltestigo-news-20261213212820</guid>
+  </item>
+
+  <item>
     <title><![CDATA[Nutribel atribuye a una aparente molestia por el ruido el incidente con un hombre armado en La Vega]]></title>
     <link>https://eltestigo.com/?rss_id=eltestigo-news-20261213202703</link>
     <description><![CDATA[La empresa Nutribel emitió un comunicado tras la viralización de un video en el que se observa a un hombre armado irrumpir en una celebración navideña que se desarrollaba en sus instalaciones, en La Vega.
@@ -1350,21 +1368,6 @@ Su organización llegó a contar con estructuras dedicadas a la logística, el t
     <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796796551/noticias/articles/20261209_060910_article.jpg" type="image/jpeg"/>
     <pubDate>Wed, 09 Dec 2026 06:12:16 +0000</pubDate>
     <guid isPermaLink="false">eltestigo-news-20261209061216</guid>
-  </item>
-
-  <item>
-    <title><![CDATA[Dan de alta a paracaidista de la FARD lesionado en ejercicios militares]]></title>
-    <link>https://eltestigo.com/?rss_id=eltestigo-news-20261209055111</link>
-    <description><![CDATA[El raso paracaidista Ventura Rosario, de la Fuerza Aérea de República Dominicana (FARD), fue dado de alta hospitalaria tras resultar lesionado durante los ejercicios militares de fin de semestre realizados en la zona fronteriza, informó este martes el Ministerio de Defensa (MIDE).
-
-El militar continuará su recuperación bajo licencia médica y siguiendo las recomendaciones de los especialistas de salud hasta lograr su restablecimiento. La institución indicó que, una vez recuperado, Rosario podrá reincorporarse a sus funciones dentro de la Fuerza Aérea.
-
-Asimismo, informó que continúa la investigación para determinar las causas y circunstancias en que ocurrió el accidente, conforme a los procedimientos establecidos para estos casos.
-
-El Ministerio de Defensa y la FARD reiteraron su compromiso de garantizar el acompañamiento y la asistencia médica necesaria al militar durante su proceso de recuperación.]]></description>
-    <enclosure url="https://res.cloudinary.com/dqbrvalg6/image/upload/v1796795410/noticias/articles/20261209_055009_article.jpg" type="image/jpeg"/>
-    <pubDate>Wed, 09 Dec 2026 05:51:11 +0000</pubDate>
-    <guid isPermaLink="false">eltestigo-news-20261209055111</guid>
   </item>
 </channel>
 </rss>
